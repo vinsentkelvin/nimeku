@@ -3,73 +3,73 @@ const animeList = [
     title: "Solo Leveling",
     genre: "Action, Fantasy",
     rating: "4.8 ★",
-    desc: "Sung Jin-Woo naik level tanpa batas.",
-    img: "https://picsum.photos/seed/solo/400/560",
-    link: "https://www.crunchyroll.com/series/GH7H03Q20/solo-leveling"
+    desc: "Sung Jin-Woo, hunter terlemah, mendapat kemampuan naik level tanpa batas.",
+    img: "images/solo-leveling.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Solo%20Leveling"
   },
   {
     title: "Demon Slayer",
     genre: "Action, Adventure",
     rating: "4.9 ★",
-    desc: "Tanjiro menyelamatkan adiknya.",
-    img: "https://picsum.photos/seed/kimetsu/400/560",
-    link: "https://www.crunchyroll.com/series/GY5903R0R/demon-slayer-kimetsu-no-yaiba"
+    desc: "Tanjiro berjuang melawan iblis untuk menyembuhkan adiknya.",
+    img: "images/demon-slayer.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Demon%20Slayer"
   },
   {
     title: "Attack on Titan",
     genre: "Action, Drama",
     rating: "4.8 ★",
-    desc: "Melawan raksasa misterius.",
-    img: "https://picsum.photos/seed/aot/400/560",
-    link: "https://www.crunchyroll.com/series/GY8VEQ95EY/attack-on-titan"
+    desc: "Manusia bertahan hidup dari serangan raksasa misterius.",
+    img: "images/attack-on-titan.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Attack%20on%20Titan"
   },
   {
     title: "Frieren",
     genre: "Adventure, Drama",
     rating: "4.9 ★",
-    desc: "Perjalanan sang elf penyihir.",
-    img: "https://picsum.photos/seed/frieren/400/560",
-    link: "https://www.crunchyroll.com/series/GG5H5XQ3D/frieren-beyond-journeys-end"
+    desc: "Perjalanan seorang elf memahami arti kehidupan.",
+    img: "images/frieren.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Frieren"
   },
   {
     title: "One Piece",
     genre: "Adventure, Comedy",
     rating: "4.7 ★",
-    desc: "Mencari harta One Piece.",
-    img: "https://picsum.photos/seed/onepiece/400/560",
-    link: "https://www.crunchyroll.com/series/GY9X03R9R/one-piece"
+    desc: "Petualangan Luffy mencari harta legendaris One Piece.",
+    img: "images/one-piece.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=One%20Piece"
   },
   {
     title: "Jujutsu Kaisen",
     genre: "Action, Fantasy",
     rating: "4.8 ★",
-    desc: "Melawan kutukan dunia.",
-    img: "https://picsum.photos/seed/jjk/400/560",
-    link: "https://www.crunchyroll.com/series/GEXH3WX0R/jujutsu-kaisen"
+    desc: "Yuji melawan kutukan yang mengancam dunia.",
+    img: "images/jujutsu-kaisen.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Jujutsu%20Kaisen"
   },
   {
     title: "Spy x Family",
     genre: "Comedy, Action",
     rating: "4.8 ★",
-    desc: "Keluarga palsu yang seru.",
-    img: "https://picsum.photos/seed/spy/400/560",
-    link: "https://www.crunchyroll.com/series/G9X03R9S9/spy-x-family"
+    desc: "Mata-mata membuat keluarga palsu untuk misi rahasia.",
+    img: "images/spy-x-family.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family"
   },
   {
     title: "Your Name",
     genre: "Romance, Fantasy",
     rating: "4.9 ★",
-    desc: "Dua jiwa saling terhubung.",
-    img: "https://picsum.photos/seed/kiminonawa/400/560",
-    link: "https://www.crunchyroll.com/series/GG8803Q00/your-name"
+    desc: "Dua jiwa yang saling terhubung dalam mimpi.",
+    img: "images/your-name.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Your%20Name"
   },
   {
     title: "Violet Evergarden",
     genre: "Drama, Fantasy",
     rating: "4.9 ★",
-    desc: "Belajar arti perasaan.",
-    img: "https://picsum.photos/seed/violet/400/560",
-    link: "https://www.crunchyroll.com/series/GK9X03R0V/violet-evergarden"
+    desc: "Belajar memahami arti kata-kata dan perasaan.",
+    img: "images/violet-evergarden.jpg",
+    link: "https://www.youtube.com/@MuseIndonesia/search?query=Violet%20Evergarden"
   }
 ];
 
@@ -89,6 +89,7 @@ function tampilkanSemua() {
           <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
           <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
+          <p style="color:#34d399; font-size:0.8rem; margin-top:4px;">▶ Tonton di YouTube</p>
         </div>
       </a>
     `;
@@ -118,6 +119,7 @@ document.getElementById('genre-filter').addEventListener('change', function() {
           <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
           <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
+          <p style="color:#34d399; font-size:0.8rem; margin-top:4px;">▶ Tonton di YouTube</p>
         </div>
       </a>
     `;
@@ -147,6 +149,7 @@ document.getElementById('search-anime').addEventListener('input', function() {
           <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
           <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
+          <p style="color:#34d399; font-size:0.8rem; margin-top:4px;">▶ Tonton di YouTube</p>
         </div>
       </a>
     `;
