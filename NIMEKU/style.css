@@ -17,7 +17,6 @@ body {
     padding: 0 20px;
 }
 
-/* HEADER */
 .header {
     background: rgba(15, 11, 24, 0.95);
     padding: 15px 0;
@@ -73,7 +72,6 @@ body {
     border-color: #7c3aed;
 }
 
-/* BANNER */
 .banner-section {
     margin: 30px 0 40px;
 }
@@ -139,7 +137,6 @@ body {
     border: 2px solid #7c3aed;
 }
 
-/* FILTER GENRE */
 .filter-section {
     margin-bottom: 30px;
 }
@@ -177,7 +174,6 @@ body {
     color: white;
 }
 
-/* LAYOUT UTAMA */
 .main-content {
     margin-bottom: 60px;
 }
@@ -215,7 +211,6 @@ body {
     font-weight: normal;
 }
 
-/* GRID ANIME */
 .anime-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
@@ -291,7 +286,6 @@ body {
     color: #6b7280;
 }
 
-/* SIDEBAR */
 .sidebar-widget {
     background: #1a132b;
     border-radius: 10px;
@@ -370,7 +364,6 @@ body {
     margin-top: 2px;
 }
 
-/* HALAMAN DETAIL */
 .detail-wrap {
     background: #1a132b;
     border-radius: 12px;
