@@ -77,10 +77,13 @@ a {
   color: white;
 }
 
-/* HERO BANNER */
+
+/* =================================
+   HERO BANNER - NIMEKU JAPAN EDITION
+================================= */
 
 .hero {
-  min-height: 450px;
+  min-height: 480px;
   padding: 80px 7%;
   display: flex;
   align-items: center;
@@ -88,14 +91,104 @@ a {
   overflow: hidden;
 
   background:
-  linear-gradient(
-    90deg,
-    rgba(8, 11, 20, .98) 0%,
-    rgba(8, 11, 20, .82) 45%,
-    rgba(8, 11, 20, .20) 100%
-  ),
-  url("https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1600&q=85")
-  center 45% / cover no-repeat;
+    linear-gradient(
+      90deg,
+      rgba(8, 5, 22, .97) 0%,
+      rgba(15, 8, 35, .85) 40%,
+      rgba(20, 8, 45, .38) 75%,
+      rgba(8, 5, 22, .25) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 5, 22, .55),
+      transparent 55%
+    ),
+    url("https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2000&q=90")
+    center 50% / cover no-repeat;
+
+  border-bottom: 1px solid rgba(139, 92, 246, .25);
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 2;
+}
+
+.tagline {
+  color: #c4a5fd;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  text-shadow: 0 0 15px rgba(167, 139, 250, .6);
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  margin: 18px 0;
+  color: #ffffff;
+  text-shadow: 0 4px 25px rgba(0, 0, 0, .6);
+}
+
+.hero h1 span {
+  color: #a78bfa;
+  text-shadow: 0 0 25px rgba(139, 92, 246, .65);
+}
+
+.hero-content p {
+  color: #d1c8e8;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 27px;
+  background: linear-gradient(135deg, #9333ea, #6d28d9);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 5px 25px rgba(139, 92, 246, .35);
+  transition: .25s;
+}
+
+.hero-button:hover {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(139, 92, 246, .5);
+}
+
+.hero-decoration {
+  position: absolute;
+  right: 12%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 300px;
+  font-weight: 900;
+  color: rgba(167, 139, 250, .10);
+  text-shadow: 0 0 80px rgba(139, 92, 246, .3);
+  pointer-events: none;
+}
+
+/* MOBILE BANNER */
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 400px;
+    padding: 60px 6%;
+    background-position: center;
+  }
+
+  .hero-decoration {
+    right: 3%;
+    font-size: 180px;
+  }
+}
+
 }
 
 .hero-content {
