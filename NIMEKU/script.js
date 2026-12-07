@@ -14,27 +14,23 @@ const animeList = [
     tipe: "TV",
     kualitas: "HD",
     totalEpisode: "12 Episode",
-    rating: "9.8",
-    penilaian: "42 penilaian",
-    simpanCount: "128",
-    kunjungan: "52,6 rb kunjungan",
     desc: "Seorang mata-mata terampil bernama Twilight ditugaskan untuk menjalankan misi rahasia kelas kakap, Operasi Strix. Dia harus menyelidiki rencana seorang pria berbahaya yang dapat mengancam perdamaian antara Negara Timur dan Negara Barat. Saat melaksanakan misi tersebut, Twilight diharuskan mempunyai istri dan anak palsu agar dapat mendekati targetnya, Donovan Desmond. Namun, istri dan anak palsu Twilight bukanlah sembarang orang, bahkan mereka bisa dikategorikan sebagai orang berbahaya. Istrinya yang bernama Yor merupakan seorang pembunuh, sedangkan anak perempuannya Anya adalah seorang telepati. Mereka bertiga menjadi keluarga palsu dan tinggal bersama sambil merahasiakan identitas masing-masing. Lantas, bagaimana kelanjutannya? Apakah identitas mereka akan terkuak seiring berjalannya waktu?",
     sumber: "Muse Indonesia",
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "EPISODE 1 S1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 2, title: "EPISODE 2 S1", link: "https://www.youtube.com/watch?v=wOHVFHTYoSA&list", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 3, title: "EPISODE 3 S1", link: "https://www.youtube.com/watch?v=piq46ZRYSwk&t", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 4, title: "EPISODE 4 S1", link: "https://www.youtube.com/watch?v=dyBIJmbhINU&t", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 5, title: "EPISODE 5 S1", link: "https://www.youtube.com/watch?v=Ag03fRl0_qg", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 6, title: "EPISODE 6 S1", link: "https://www.youtube.com/watch?v=y__zYZx2Xok", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 7, title: "EPISODE 7 S1", link: "https://www.youtube.com/watch?v=xcyESTuawZg", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 8, title: "EPISODE 8 S1", link: "https://www.youtube.com/watch?v=2gTJc18NZLI", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 9, title: "EPISODE 9 S1", link: "https://www.youtube.com/watch?v=kCjxVtkSa20", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 10, title: "EPISODE 10 S1", link: "https://www.youtube.com/watch?v=KdCVoJcJiG4", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 11, title: "EPISODE 11 S1", link: "https://www.youtube.com/watch?v=w4QpayF4Oxc", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 12, title: "EPISODE 12 S1", link: "https://www.youtube.com/watch?v=Je4x1zHRd3o", dubInfo: "🎙️ Dubbing Indonesia" }
+      { ep: 1, title: "EPISODE 1 S1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38" },
+      { ep: 2, title: "EPISODE 2 S1", link: "https://www.youtube.com/watch?v=wOHVFHTYoSA" },
+      { ep: 3, title: "EPISODE 3 S1", link: "https://www.youtube.com/watch?v=piq46ZRYSwk" },
+      { ep: 4, title: "EPISODE 4 S1", link: "https://www.youtube.com/watch?v=dyBIJmbhINU" },
+      { ep: 5, title: "EPISODE 5 S1", link: "https://www.youtube.com/watch?v=Ag03fRl0_qg" },
+      { ep: 6, title: "EPISODE 6 S1", link: "https://www.youtube.com/watch?v=y__zYZx2Xok" },
+      { ep: 7, title: "EPISODE 7 S1", link: "https://www.youtube.com/watch?v=xcyESTuawZg" },
+      { ep: 8, title: "EPISODE 8 S1", link: "https://www.youtube.com/watch?v=2gTJc18NZLI" },
+      { ep: 9, title: "EPISODE 9 S1", link: "https://www.youtube.com/watch?v=kCjxVtkSa20" },
+      { ep: 10, title: "EPISODE 10 S1", link: "https://www.youtube.com/watch?v=KdCVoJcJiG4" },
+      { ep: 11, title: "EPISODE 11 S1", link: "https://www.youtube.com/watch?v=w4QpayF4Oxc" },
+      { ep: 12, title: "EPISODE 12 S1", link: "https://www.youtube.com/watch?v=Je4x1zHRd3o" }
     ]
   },
   {
@@ -49,31 +45,27 @@ const animeList = [
     tipe: "TV",
     kualitas: "HD",
     totalEpisode: "12 Episode",
-    rating: "9.5",
-    penilaian: "1.122.981 penonton",
-    simpanCount: "8.187",
-    kunjungan: "1,1 rb kunjungan",
     desc: "Seorang pemuda meminjam kekuatan sihir yang luar biasa besar, namun ada harga yang harus dibayar — secara cicilan. Setiap kali menggunakan sihir, tagihannya datang mendekat. Sebuah kisah tentang utang sihir dan perjuangan melawan takdir.",
     sumber: "Muse Indonesia",
     img: "https://i.postimg.cc/9XwxdDtv/Kashita-Maryoku-wa-Revo-Barai-de-Kyousei-Choushuu.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
     episodes: [
-      { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️Jepang" },
-      { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Jepang" },
-      { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Jepang" },
-      { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Jepang" },
-      { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Jepang" },
-      { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Jepang" },
-      { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Jepang" },
-      { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Jepang" },
-      { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Jepang" },
-      { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Jepang" }
+      { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU" },
+      { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0" },
+      { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk" },
+      { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac" },
+      { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU" },
+      { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ" },
+      { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80" },
+      { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk" },
+      { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0" },
+      { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ" }
     ]
   }
 ];
 
 // ==============================================
-// KODE TAMPILAN - JANGAN DIUBAH
+// KODE TAMPILAN
 // ==============================================
 let animeTerpilih = null;
 
@@ -95,7 +87,6 @@ function tampilkanDaftarAnime(list) {
           <div style="display:flex; gap:6px; flex-wrap:wrap; margin:8px 0;">
             ${anime.genre.map(g => `<span style="background:#1e293b; color:#a5b4fc; font-size:0.7rem; padding:2px 8px; border-radius:4px;">${g}</span>`).join('')}
           </div>
-          <p style="color:#34d399; font-size:0.75rem; margin:4px 0;">🎙️ Tersedia Dubbing Indonesia</p>
           <button style="margin-top:10px; background:linear-gradient(90deg,#7c3aed,#a855f7); color:white; border:none; padding:8px 16px; border-radius:6px; cursor:pointer; font-size:0.9rem; font-weight:500;">▶ Lihat Detail & Tonton</button>
         </div>
       </div>
@@ -145,29 +136,10 @@ function bukaDetailAnime(id) {
           ${animeTerpilih.genre.map(g => `<span style="background:#2e1065; color:#c4b5fd; font-size:0.8rem; padding:5px 12px; border-radius:4px;">${g}</span>`).join('')}
         </div>
         
-        <div style="display:flex; gap:15px; align-items:center; margin-bottom:25px;">
-          <button style="display:flex; align-items:center; gap:8px; background:#1e1b4b; color:#ddd6fe; border:none; padding:8px 16px; border-radius:6px; cursor:pointer; font-size:0.85rem;">
-            ☆ Simpan anime <span style="background:#312e81; padding:1px 6px; border-radius:3px; font-size:0.75rem;">${animeTerpilih.simpanCount}</span>
-          </button>
-          <span style="font-size:0.85rem; color:#6b7280;">👁️ ${animeTerpilih.kunjungan}</span>
-        </div>
-        
         <div style="margin-bottom:25px;">
           <h3 style="font-size:1rem; color:#e0e7ff; margin:0 0 10px 0;">Sinopsis</h3>
           <p style="color:#9ca3af; font-size:0.9rem; line-height:1.7; margin:0;">${animeTerpilih.desc}</p>
           <p style="font-size:0.8rem; color:#6b7280; margin-top:8px;">(Source: ${animeTerpilih.sumber})</p>
-        </div>
-        
-        <div style="background:#1e1b4b; padding:20px; border-radius:8px; border:1px solid #312e81;">
-          <h3 style="font-size:0.95rem; color:#ddd6fe; margin:0 0 12px 0;">⭐ Rating Pengguna</h3>
-          <div style="display:flex; align-items:center; gap:15px; margin-bottom:15px;">
-            <span style="font-size:2rem; font-weight:bold; color:#facc15;">${animeTerpilih.rating}</span>
-            <span style="color:#9ca3af; font-size:0.85rem;">/10 • ${animeTerpilih.penilaian}</span>
-          </div>
-          <div style="display:flex; gap:8px; margin-bottom:10px;">
-            ${[1,2,3,4,5].map(s => `<span style="font-size:1.5rem; color:#312e81;">★</span>`).join('')}
-          </div>
-          <p style="font-size:0.8rem; color:#6b7280;">Login untuk memberikan bintang pada anime ini.</p>
         </div>
       </div>
     </div>
@@ -186,7 +158,6 @@ function bukaDetailAnime(id) {
             <span style="background:#7c3aed; color:white; min-width:36px; height:36px; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:bold; font-size:0.9rem;">${ep.ep}</span>
             <div style="flex:1; min-width:0;">
               <p style="font-weight:500; margin:0; font-size:0.9rem; color:#e0e7ff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${ep.title}</p>
-              <p style="font-size:0.7rem; color:#34d399; margin:2px 0 0 0;">${ep.dubInfo}</p>
             </div>
             <span style="color:#facc15; font-size:0.85rem;">▶</span>
           </a>
