@@ -143,7 +143,7 @@ const animeList = [
     status: "Tayang Lengkap",
     totalEpisodes: "Berlanjut",
     desc: "Mata-mata, pembunuh, dan pembaca pikiran — keluarga palsu yang penuh kehangatan.",
-    img: "images/spy-x-family.jpg",
+    img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
       { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family%20Episode%201" },
