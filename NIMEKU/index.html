@@ -1,307 +1,91 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NIMEKU - Temukan Anime Favoritmu</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-    body {
-      background-color: #0a0f1f;
-      color: #fff;
-      line-height: 1.6;
-    }
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-    header {
-      background-color: rgba(10, 15, 31, 0.95);
-      padding: 18px 0;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      border-bottom: 1px solid #1e293b;
-    }
-    header .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo {
-      font-size: 1.5rem;
-      font-weight: 800;
-      background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      text-decoration: none;
-    }
-    nav a {
-      color: #cbd5e1;
-      text-decoration: none;
-      margin-left: 25px;
-      font-weight: 500;
-      transition: color 0.3s;
-    }
-    nav a:hover, nav a.active {
-      color: #8b5cf6;
-    }
-    .hero {
-      background: linear-gradient(rgba(10, 15, 31, 0.70), rgba(10, 15, 31, 0.80)), 
-                  url('https://i.postimg.cc/DyhDfDjk/sung-jinwoo-3840x2160-21872.jpg');
-      background-position: center top;
-      background-size: cover;
-      background-repeat: no-repeat;
-      min-height: 85vh;
-      display: flex;
-      align-items: center;
-      padding: 80px 0;
-    }
-    .hero .container {
-      position: relative;
-      z-index: 2;
-    }
-    .hero p.subtitle-top {
-      color: #a5b4fc;
-      font-size: 1rem;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 15px;
-    }
-    .hero h1 {
-      font-size: clamp(2.5rem, 7vw, 4rem);
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 25px;
-    }
-    .hero h1 span {
-      background: linear-gradient(90deg, #60a5fa, #a78bfa);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero p.desc {
-      font-size: 1.1rem;
-      color: #e0e7ff;
-      max-width: 550px;
-      margin-bottom: 35px;
-    }
-    .btn-primary {
-      display: inline-block;
-      background: linear-gradient(90deg, #3b82f6, #8b5cf6);
-      color: white;
-      padding: 16px 40px;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 1.05rem;
-      text-decoration: none;
-      box-shadow: 0 8px 30px rgba(59, 130, 246, 0.25);
-      transition: transform 0.3s ease;
-    }
-    .btn-primary:hover {
-      transform: translateY(-3px);
-    }
-    section {
-      padding: 70px 0;
-    }
-    .section-header p:first-child {
-      color: #93c5fd;
-      font-size: 0.9rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-    .section-header h2 {
-      font-size: 2.2rem;
-      color: white;
-      margin-bottom: 10px;
-    }
-    .section-header .subtitle {
-      color: #9ca3af;
-      font-size: 1rem;
-      margin-bottom: 15px;
-    }
-    #result-count {
-      color: #9ca3af;
-      font-size: 0.95rem;
-      margin-bottom: 25px;
-    }
-    .search-box {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 35px;
-    }
-    .search-box input,
-    .search-box select {
-      padding: 14px 18px;
-      border-radius: 8px;
-      border: none;
-      background: #1e293b;
-      color: white;
-      font-size: 1rem;
-    }
-    .search-box input {
-      flex: 1;
-      min-width: 250px;
-    }
-    .search-box select {
-      cursor: pointer;
-    }
-    .anime-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 25px;
-    }
-    .anime-card {
-      background: #1e293b;
-      border-radius: 12px;
-      overflow: hidden;
-      transition: transform 0.3s ease;
-    }
-    .anime-card:hover {
-      transform: translateY(-5px);
-    }
-    .anime-card a {
-      text-decoration: none;
-      color: inherit;
-    }
-    .anime-card img {
-      width: 100%;
-      height: 400px;
-      object-fit: cover;
-    }
-    .anime-info {
-      padding: 15px;
-    }
-    .anime-info h3 {
-      color: white;
-      margin: 0 0 8px 0;
-      font-size: 1.1rem;
-    }
-    .anime-info p {
-      color: #9ca3af;
-      margin: 4px 0;
-      font-size: 0.9rem;
-    }
-    .anime-rating {
-      color: #fbbf24 !important;
-      font-weight: 600;
-    }
-    .empty-message {
-      text-align: center;
-      color: #9ca3af;
-      padding: 40px;
-      grid-column: 1 / -1;
-    }
-    footer {
-      background: #0f172a;
-      padding: 40px 0 25px;
-      border-top: 1px solid #1e293b;
-    }
-    footer p {
-      text-align: center;
-      color: #64748b;
-      font-size: 0.9rem;
-    }
-    .footer-links {
-      text-align: center;
-      margin-top: 15px;
-    }
-    .footer-links a {
-      color: #94a3b8;
-      margin: 0 12px;
-      font-size: 0.9rem;
-      text-decoration: none;
-    }
-    .footer-links a:hover {
-      color: #8b5cf6;
-    }
-    @media (max-width: 768px) {
-      nav a {
-        margin-left: 15px;
-      }
-      .search-box {
-        flex-direction: column;
-      }
-      .search-box input {
-        width: 100%;
-      }
-      .anime-grid {
-        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-        gap: 15px;
-      }
-      .anime-card img {
-        height: 240px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimeku - Nonton Anime Subtitle Indonesia</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <div class="container">
-      <a href="index.html" class="logo">NIMEKU</a>
-      <nav>
-        <a href="index.html" class="active">Beranda</a>
-        <a href="tentang.html">Tentang</a>
-        <a href="kontak.html">Kontak</a>
-      </nav>
-    </div>
-  </header>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Nimeku</a>
+            <nav class="nav">
+                <a href="#" class="nav-link active">Beranda</a>
+                <a href="#" class="nav-link">Sedang Tayang</a>
+                <a href="#" class="nav-link">Selesai</a>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="search-anime" placeholder="Cari anime...">
+            </div>
+        </div>
+    </header>
 
-  <section class="hero">
-    <div class="container">
-      <p class="subtitle-top">SELAMAT DATANG DI NIMEKU DUBBING INDO/JEPANG</p>
-      <h1>Temukan Dunia<br><span>Anime Favoritmu.</span></h1>
-      <p class="desc">Jelajahi judul anime dari berbagai genre. Temukan cerita menarik, rekomendasi terbaru, dan tontonan terbaik untukmu.</p>
-      <a href="#explore" class="btn-primary">Mulai Jelajahi</a>
-    </div>
-  </section>
+    <!-- BANNER UTAMA -->
+    <section class="banner-section">
+        <div class="container">
+            <div class="banner-container">
+                <div class="banner-slide">
+                    <div class="banner-info">
+                        <span class="status-tag">PILIHAN NIMEKU</span>
+                        <h2 id="banner-title">Frieren: Beyond Journey's End</h2>
+                        <p class="banner-meta">⭐ 9.1 • TV Series • 2023 • 28 menit</p>
+                        <p id="banner-desc">Setelah Raja Iblis tumbang, pahlawan yang menempuh perjalanan ribuan tahun masih memiliki sihir yang belum selesai. Ini adalah kisah tentang perjalanan pulang yang tak pernah berakhir.</p>
+                        <button class="banner-btn">▶ Mulai Nonton</button>
+                        <button class="banner-btn secondary">Detail Anime</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="explore">
-    <div class="container">
-      <div class="section-header">
-        <p>KOLEKSI ANIME</p>
-        <h2>Jelajahi Anime</h2>
-        <p class="subtitle">Cari dan temukan anime terbaik yang ingin kamu tonton.</p>
-        <p id="result-count">9 anime ditemukan</p>
-      </div>
+    <!-- FILTER GENRE CEPAT -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="quick-genres">
+                <span>Lagi ingin cerita apa?</span>
+                <button class="genre-tag active" data-genre="all">Semua</button>
+                <button class="genre-tag" data-genre="Aksi">Aksi</button>
+                <button class="genre-tag" data-genre="Komedi">Komedi</button>
+                <button class="genre-tag" data-genre="Romansa">Romansa</button>
+                <button class="genre-tag" data-genre="Fantasi">Fantasi</button>
+                <button class="genre-tag" data-genre="Petualangan">Petualangan</button>
+                <button class="genre-tag" data-genre="Drama">Drama</button>
+            </div>
+        </div>
+    </section>
 
-      <div class="search-box">
-        <input type="text" id="search-anime" placeholder="Cari judul anime...">
-        <select id="genre-filter">
-          <option value="all">Semua Genre</option>
-          <option value="Action">Action</option>
-          <option value="Adventure">Adventure</option>
-          <option value="Comedy">Comedy</option>
-          <option value="Drama">Drama</option>
-          <option value="Fantasy">Fantasy</option>
-          <option value="Romance">Romance</option>
-        </select>
-      </div>
+    <!-- KONTEN UTAMA -->
+    <main class="main-content">
+        <div class="container main-layout">
+            <!-- DAFTAR ANIME -->
+            <section class="anime-section">
+                <h2 class="section-title">
+                    <span>Sedang Tayang</span>
+                    <span id="result-count" class="count-info"></span>
+                </h2>
+                <div id="anime-list" class="anime-grid"></div>
+            </section>
 
-      <div id="anime-list" class="anime-grid"></div>
-    </div>
-  </section>
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <!-- UPDATE TERBARU -->
+                <div class="sidebar-widget">
+                    <h3 class="section-title">Update Terbaru <a href="#" class="see-all">Lihat semua →</a></h3>
+                    <div id="update-terbaru" class="update-list"></div>
+                </div>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Nimeku. Semua informasi disediakan untuk tujuan edukasi.</p>
-      <div class="footer-links">
-        <a href="tentang.html">Tentang</a>
-        <a href="kontak.html">Kontak</a>
-        <a href="kebijakan-privasi.html">Kebijakan Privasi</a>
-        <a href="penyangkalan.html">Penyangkalan</a>
-      </div>
-    </div>
-  </footer>
+                <!-- SKOR TERTINGGI -->
+                <div class="sidebar-widget">
+                    <h3 class="section-title">Skor Tertinggi</h3>
+                    <div id="top-rated" class="top-list"></div>
+                </div>
+            </aside>
+        </div>
+    </main>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
