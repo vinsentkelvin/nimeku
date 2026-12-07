@@ -19,7 +19,7 @@ const animeList = [
     simpanCount: "128",
     kunjungan: "52,6 rb kunjungan",
     desc: "Seorang mata-mata terampil bernama Twilight ditugaskan untuk menjalankan misi rahasia kelas kakap, Operasi Strix. Dia harus menyelidiki rencana seorang pria berbahaya yang dapat mengancam perdamaian antara Negara Timur dan Negara Barat. Saat melaksanakan misi tersebut, Twilight diharuskan mempunyai istri dan anak palsu agar dapat mendekati targetnya, Donovan Desmond. Namun, istri dan anak palsu Twilight bukanlah sembarang orang, bahkan mereka bisa dikategorikan sebagai orang berbahaya. Istrinya yang bernama Yor merupakan seorang pembunuh, sedangkan anak perempuannya Anya adalah seorang telepati. Mereka bertiga menjadi keluarga palsu dan tinggal bersama sambil merahasiakan identitas masing-masing. Lantas, bagaimana kelanjutannya? Apakah identitas mereka akan terkuak seiring berjalannya waktu?",
-    sumber: "MyAnimeList",
+    sumber: "MUSE INDONESIA",
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
