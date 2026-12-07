@@ -13,8 +13,8 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "Operasi Strix", videoId: "ftYlLDRjh38" },
-      { ep: 2, title: "Temu Pertama", videoId: "GANTI_ID_VIDEO_EP2" }
+      { ep: 1, title: "Operasi Strix", videoId: "ftYlLDRjh38&list" },
+      { ep: 2, title: "Temu Pertama", videoId: "wOHVFHTYoSA&list" }
     ]
   }
 ];
