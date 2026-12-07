@@ -58,16 +58,16 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
     episodes: [
-      { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Takarir Indonesia" },
-      { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Takarir Indonesia" }
+      { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️Jepang" },
+      { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Jepang" },
+      { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Jepang" },
+      { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Jepang" },
+      { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Jepang" },
+      { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Jepang" },
+      { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Jepang" },
+      { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Jepang" },
+      { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Jepang" },
+      { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Jepang" }
     ]
   }
 ];
