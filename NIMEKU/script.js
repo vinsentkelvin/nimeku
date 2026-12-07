@@ -16,7 +16,16 @@ const animeList = [
       { ep: 1, title: "EPISODE 1 S1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38", dubInfo: "🎙️ Dubbing Indonesia" },
       { ep: 2, title: "EPISODE 2 S1", link: "https://www.youtube.com/watch?v=wOHVFHTYoSA&list", dubInfo: "🎙️ Dubbing Indonesia" },
       { ep: 3, title: "EPISODE 3 S1", link: "https://www.youtube.com/watch?v=piq46ZRYSwk&t", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 4, title: "EPISODE 4 S1", link: "https://www.youtube.com/watch?v=dyBIJmbhINU&t", dubInfo: "🎙️ Dubbing Indonesia" }
+      { ep: 4, title: "EPISODE 4 S1", link: "https://www.youtube.com/watch?v=dyBIJmbhINU&t", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 5, title: "EPISODE 5 S1", link: "https://www.youtube.com/watch?v=Ag03fRl0_qg", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 6, title: "EPISODE 6 S1", link: "https://www.youtube.com/watch?v=y__zYZx2Xok", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 7, title: "EPISODE 7 S1", link: "https://www.youtube.com/watch?v=xcyESTuawZg", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 8, title: "EPISODE 8 S1", link: "https://www.youtube.com/watch?v=2gTJc18NZLI", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 9, title: "EPISODE 9 S1", link: "https://www.youtube.com/watch?v=kCjxVtkSa20", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 10, title: "EPISODE 10 S1", link: "https://www.youtube.com/watch?v=KdCVoJcJiG4", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 11, title: "EPISODE 11 S1", link: "https://www.youtube.com/watch?v=w4QpayF4Oxc", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 12, title: "EPISODE 12 S1", link: "https://www.youtube.com/watch?v=Je4x1zHRd3o", dubInfo: "🎙️ Dubbing Indonesia" }
+      
     ]
   }
 ];
