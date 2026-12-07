@@ -53,7 +53,8 @@
       color: #8b5cf6;
     }
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      background: linear-gradient(rgba(10, 15, 31, 0.75), rgba(10, 15, 31, 0.85)), 
+                  url('https://images.unsplash.com/photo-1536093936735-3d1935275e2b?w=1400&q=80') center/cover no-repeat;
       min-height: 85vh;
       display: flex;
       align-items: center;
@@ -61,23 +62,12 @@
       overflow: hidden;
       padding: 80px 0;
     }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at 30% 40%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
-                  radial-gradient(circle at 70% 70%, rgba(139, 92, 246, 0.12) 0%, transparent 55%);
-      z-index: 1;
-    }
     .hero .container {
       position: relative;
       z-index: 2;
     }
     .hero p.subtitle-top {
-      color: #93c5fd;
+      color: #a5b4fc;
       font-size: 1rem;
       letter-spacing: 3px;
       text-transform: uppercase;
@@ -90,13 +80,13 @@
       margin-bottom: 25px;
     }
     .hero h1 span {
-      background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+      background: linear-gradient(90deg, #60a5fa, #a78bfa);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .hero p.desc {
       font-size: 1.1rem;
-      color: #cbd5e1;
+      color: #e0e7ff;
       max-width: 550px;
       margin-bottom: 35px;
     }
@@ -268,7 +258,7 @@
     <div class="container">
       <p class="subtitle-top">SELAMAT DATANG DI NIMEKU</p>
       <h1>Temukan Dunia<br><span>Anime Favoritmu.</span></h1>
-      <p class="desc">Jelajahi ribuan judul anime dari berbagai genre. Temukan cerita menarik, rekomendasi terbaru, dan tontonan terbaik untukmu.</p>
+      <p class="desc">Jelajahi judul anime dari berbagai genre. Temukan cerita menarik, rekomendasi terbaru, dan tontonan terbaik untukmu.</p>
       <a href="#explore" class="btn-primary">Mulai Jelajahi</a>
     </div>
   </section>
