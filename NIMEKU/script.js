@@ -1,6 +1,3 @@
-// ==============================================
-// DATA ANIME
-// ==============================================
 const animeList = [
   {
     id: 10,
@@ -16,7 +13,7 @@ const animeList = [
     totalEpisode: "12 Episode",
     rating: "8.5",
     sumber: "Muse Indonesia",
-    img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
+    img: "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=400&h=560&fit=crop",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
       { ep: 1, title: "EPISODE 1 S1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38" },
@@ -48,7 +45,7 @@ const animeList = [
     totalEpisode: "28 Episode",
     rating: "9.1",
     sumber: "Muse Indonesia",
-    img: "https://i.postimg.cc/9QzZ8fFb/frieren.jpg",
+    img: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=400&h=560&fit=crop",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Frieren",
     episodes: [
       { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=example1" },
@@ -70,11 +67,9 @@ const animeList = [
     totalEpisode: "25 Episode",
     rating: "8.5",
     sumber: "Official",
-    img: "https://i.postimg.cc/mD9J3xQs/aot.jpg",
+    img: "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?w=400&h=560&fit=crop",
     channel: "",
-    episodes: [
-      { ep: 1, title: "EPISODE 01", link: "" }
-    ],
+    episodes: [{ ep: 1, title: "EPISODE 01", link: "" }],
     desc: "Beratus tahun lamanya umat manusia hidup dalam ketakutan terhadap para Titan. Cerita mengikuti Eren Yeager yang bersumpah akan membasmi semua Titan setelah kampung halamannya dihancurkan."
   },
   {
@@ -91,11 +86,9 @@ const animeList = [
     totalEpisode: "26 Episode",
     rating: "8.2",
     sumber: "Official",
-    img: "https://i.postimg.cc/0yVbVjwG/demon-slayer.jpg",
+    img: "https://images.unsplash.com/photo-1607604253020-4c7e0a1e323c?w=400&h=560&fit=crop",
     channel: "",
-    episodes: [
-      { ep: 1, title: "EPISODE 01", link: "" }
-    ],
+    episodes: [{ ep: 1, title: "EPISODE 01", link: "" }],
     desc: "Tanjiro Kamado memulai perjalanan menjadi pembasmi iblis setelah keluarganya dibantai dan adiknya berubah menjadi iblis."
   },
   {
@@ -112,11 +105,9 @@ const animeList = [
     totalEpisode: "12 Episode",
     rating: "8.2",
     sumber: "Official",
-    img: "https://i.postimg.cc/FsKNj35k/one-punch.jpg",
+    img: "https://images.unsplash.com/photo-1601850495983-3c060ab504e4?w=400&h=560&fit=crop",
     channel: "",
-    episodes: [
-      { ep: 1, title: "EPISODE 01", link: "" }
-    ],
+    episodes: [{ ep: 1, title: "EPISODE 01", link: "" }],
     desc: "Seorang pahlawan yang terlalu kuat sehingga bisa mengalahkan musuh hanya dengan satu pukulan. Kisah tentang pahlawan terkuat yang merasa kurang."
   },
   {
@@ -133,11 +124,9 @@ const animeList = [
     totalEpisode: "25 Episode",
     rating: "8.5",
     sumber: "Official",
-    img: "https://i.postimg.cc/63ZbMZq8/sao.jpg",
+    img: "https://images.unsplash.com/photo-1559360294-3d0f2d5f9f97?w=400&h=560&fit=crop",
     channel: "",
-    episodes: [
-      { ep: 1, title: "EPISODE 01", link: "" }
-    ],
+    episodes: [{ ep: 1, title: "EPISODE 01", link: "" }],
     desc: "Ribuan pemain terjebak di dalam sebuah game VRMMORPG. Jika mereka mati di dalam game, mereka mati juga di dunia nyata. Satu-satunya cara keluar adalah menyelesaikan game-nya."
   },
   {
@@ -154,22 +143,22 @@ const animeList = [
     totalEpisode: "1 Film",
     rating: "8.5",
     sumber: "Official",
-    img: "https://i.postimg.cc/Wz53t99k/kimi-no-nawa.jpg",
+    img: "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=400&h=560&fit=crop",
     channel: "",
     episodes: [],
     desc: "Seorang anak laki-laki di kota dan seorang anak perempuan di pedesaan tiba-tiba saling bertukar tubuh. Sebuah kisah cinta yang melintasi ruang dan waktu."
   }
 ];
 
-// ==============================================
-// VARIABEL GLOBAL
-// ==============================================
 let animeTerpilih = null;
 let filterGenre = 'all';
+let daftarAsli = '';
 
-// ==============================================
-// FUNGSI RENDER DAFTAR ANIME
-// ==============================================
+function simpanDaftarAsli() {
+  const wadah = document.getElementById('anime-list');
+  if (wadah) daftarAsli = wadah.innerHTML;
+}
+
 function tampilkanAnime(list) {
   const wadah = document.getElementById('anime-list');
   if (!wadah) return;
@@ -182,7 +171,7 @@ function tampilkanAnime(list) {
       <span class="rating-badge">⭐ ${anime.rating}</span>
       <span class="ep-badge">${anime.totalEpisode.replace(' Episode', '')}</span>
       <span class="sub-badge">SUB INDO</span>
-      <img src="${anime.img}" alt="${anime.titleJp}" loading="lazy" onerror="this.src='https://via.placeholder.com/170x227/1a132b/e0e7ff?text=${anime.titleJp.charAt(0)}'">
+      <img src="${anime.img}" alt="${anime.titleJp}" loading="lazy">
       <h3>${anime.titleJp}</h3>
       <p>${anime.tipe} • ${anime.tahun}</p>
     `;
@@ -194,23 +183,21 @@ function tampilkanAnime(list) {
   if (info) info.textContent = `${list.length} anime ditemukan`;
 }
 
-// ==============================================
-// BUKA HALAMAN DETAIL
-// ==============================================
 function bukaDetailAnime(id) {
   animeTerpilih = animeList.find(a => a.id === id);
   if (!animeTerpilih) return;
 
+  simpanDaftarAsli(); // ← simpan daftar sebelum diganti detail
+
   const wadah = document.querySelector('.anime-section');
   const sidebar = document.querySelector('.sidebar');
   const mainLayout = document.querySelector('.main-layout');
+  const heading = document.getElementById('section-heading');
 
-  // Sembunyikan daftar & sidebar
-  wadah.innerHTML = '';
   if (sidebar) sidebar.style.display = 'none';
   if (mainLayout) mainLayout.style.gridTemplateColumns = '1fr';
+  if (heading) heading.style.display = 'none';
 
-  // Tampilkan detail
   wadah.innerHTML = `
     <div class="detail-wrap">
       <button class="back-btn" id="kembali-btn">← Kembali ke Daftar</button>
@@ -253,32 +240,28 @@ function bukaDetailAnime(id) {
         </div>
       ` : ''}
 
-      <p class="footer-note">Semua video disediakan oleh ${animeTerpilih.sumber} • Klik episode untuk menonton</p>
+      <p class="footer-note">Semua video disediakan oleh ${animeTerpilih.sumber || 'Muse Indonesia'} • Klik episode untuk menonton</p>
     </div>
   `;
 
-  // Event tombol kembali
   document.getElementById('kembali-btn').addEventListener('click', kembaliKeBeranda);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// ==============================================
-// KEMBALI KE BERANDA
-// ==============================================
 function kembaliKeBeranda() {
   animeTerpilih = null;
   const sidebar = document.querySelector('.sidebar');
   const mainLayout = document.querySelector('.main-layout');
+  const heading = document.getElementById('section-heading');
   
   if (sidebar) sidebar.style.display = 'block';
   if (mainLayout) mainLayout.style.gridTemplateColumns = '1fr 320px';
+  if (heading) heading.style.display = 'block';
   
   terapkanFilterDanTampilkan();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// ==============================================
-// UPDATE SIDEBAR: UPDATE TERBARU
-// ==============================================
 function tampilkanUpdateTerbaru() {
   const wadah = document.getElementById('update-terbaru');
   if (!wadah) return;
@@ -294,7 +277,6 @@ function tampilkanUpdateTerbaru() {
     </div>
   `).join('');
 
-  // Tambah klik
   wadah.querySelectorAll('.update-item').forEach(item => {
     item.addEventListener('click', () => {
       const id = parseInt(item.getAttribute('data-id'));
@@ -303,9 +285,6 @@ function tampilkanUpdateTerbaru() {
   });
 }
 
-// ==============================================
-// UPDATE SIDEBAR: SKOR TERTINGGI
-// ==============================================
 function tampilkanSkorTertinggi() {
   const wadah = document.getElementById('top-rated');
   if (!wadah) return;
@@ -331,9 +310,6 @@ function tampilkanSkorTertinggi() {
   });
 }
 
-// ==============================================
-// FILTER BERDASARKAN GENRE
-// ==============================================
 function terapkanFilterDanTampilkan() {
   let hasil = animeList;
   if (filterGenre !== 'all') {
@@ -342,15 +318,11 @@ function terapkanFilterDanTampilkan() {
   tampilkanAnime(hasil);
 }
 
-// ==============================================
-// INISIALISASI SAAT HALAMAN DIMUAT
-// ==============================================
 document.addEventListener('DOMContentLoaded', () => {
   tampilkanAnime(animeList);
   tampilkanUpdateTerbaru();
   tampilkanSkorTertinggi();
 
-  // Filter genre klik
   document.querySelectorAll('.genre-tag').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.genre-tag').forEach(b => b.classList.remove('active'));
@@ -360,7 +332,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Pencarian
   const kotakCari = document.getElementById('search-anime');
   if (kotakCari) {
     kotakCari.addEventListener('input', (e) => {
@@ -376,11 +347,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Tombol banner
-  document.getElementById('banner-detail')?.addEventListener('click', () => {
-    bukaDetailAnime(1); // Frieren
-  });
-  document.getElementById('banner-watch')?.addEventListener('click', () => {
-    bukaDetailAnime(1);
-  });
+  document.getElementById('banner-detail')?.addEventListener('click', () => bukaDetailAnime(1));
+  document.getElementById('banner-watch')?.addEventListener('click', () => bukaDetailAnime(1));
 });
