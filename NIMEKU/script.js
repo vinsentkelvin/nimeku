@@ -39,7 +39,7 @@ const animeList = [
   }
 ];
 {
-  id: 2,
+  id: 1,
   titleJp: "Kashita Maryoku wa Revo Barai de Kyousei Choushuu Sub Indo",
   titleId: "Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan",
   pageTitle: "Nonton Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan Subtitle Indonesia",
