@@ -4,9 +4,9 @@ const animeList = [
     title: "Solo Leveling",
     genre: "Action, Fantasy",
     rating: "4.8 ★",
-    description: "Sung Jin-Woo, hunter terlembut, mendapat kemampuan unik untuk naik level tanpa batas.",
-    image: "https://upload.wikimedia.org/wikipedia/en/7/71/Solo_Leveling_key_visual.jpg",
-    link: ""https://i.imgur.com/6QZ8X3W.jpg",  // Solo Leveling"
+    description: "Sung Jin-Woo, hunter terlemah, mendapat kemampuan unik untuk naik level tanpa batas.",
+    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500",
+    link: "https://www.crunchyroll.com/series/GH7H03Q20/solo-leveling"
   },
   {
     id: 2,
@@ -14,7 +14,7 @@ const animeList = [
     genre: "Action, Adventure",
     rating: "4.9 ★",
     description: "Tanjiro Kamado berjuang melawan iblis untuk menyembuhkan adiknya yang berubah menjadi iblis.",
-    image: ""https://i.imgur.com/kC9z7L9.jpg",  // Demon Slayer",
+    image: "https://images.unsplash.com/photo-1607604253951-1908a36e82e9?w=500",
     link: "https://www.crunchyroll.com/series/GY5903R0R/demon-slayer-kimetsu-no-yaiba"
   },
   {
@@ -23,7 +23,7 @@ const animeList = [
     genre: "Action, Drama",
     rating: "4.8 ★",
     description: "Manusia bertahan hidup dari serangan raksasa misterius yang memakan manusia.",
-    image: "https://upload.wikimedia.org/wikipedia/en/d/d5/Shingeki_no_Kyojin.png",
+    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
     link: "https://www.crunchyroll.com/series/GY8VEQ95EY/attack-on-titan"
   },
   {
@@ -32,7 +32,7 @@ const animeList = [
     genre: "Adventure, Drama",
     rating: "4.9 ★",
     description: "Perjalanan seorang elf penyihir memahami arti kehidupan setelah mengalahkan Raja Iblis.",
-    image: "https://upload.wikimedia.org/wikipedia/en/0/0b/Frieren_Beyond_Journey%27s_End_key_visual.jpg",
+    image: "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
     link: "https://www.crunchyroll.com/series/GG5H5XQ3D/frieren-beyond-journeys-end"
   },
   {
@@ -41,7 +41,7 @@ const animeList = [
     genre: "Adventure, Comedy",
     rating: "4.7 ★",
     description: "Monkey D. Luffy dan kru topi jerami mencari harta terlegendaris, One Piece.",
-    image: "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece_Logo.png",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
     link: "https://www.crunchyroll.com/series/GY9X03R9R/one-piece"
   },
   {
@@ -50,7 +50,7 @@ const animeList = [
     genre: "Action, Fantasy",
     rating: "4.8 ★",
     description: "Itadori Yuji menelan jari kutukan dan terjun ke dunia jujutsu untuk melindungi orang lain.",
-    image: "https://upload.wikimedia.org/wikipedia/en/4/46/Jujutsu_Kaisen_season_1_key_visual.jpg",
+    image: "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?w=500",
     link: "https://www.crunchyroll.com/series/GEXH3WX0R/jujutsu-kaisen"
   },
   {
@@ -58,8 +58,8 @@ const animeList = [
     title: "Spy x Family",
     genre: "Comedy, Action",
     rating: "4.8 ★",
-    description: "Seorang mata-mata membuat keluarga palsu untuk misi rahasia, tapi ternyata isinya semua orang hebat.",
-    image: "https://upload.wikimedia.org/wikipedia/en/8/82/Spy_x_Family_key_visual.jpg",
+    description: "Seorang mata-mata membuat keluarga palsu untuk misi rahasia.",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500",
     link: "https://www.crunchyroll.com/series/G9X03R9S9/spy-x-family"
   },
   {
@@ -68,7 +68,7 @@ const animeList = [
     genre: "Romance, Fantasy",
     rating: "4.9 ★",
     description: "Dua orang yang belum pernah bertemu tiba-tiba saling bertukar tubuh dalam mimpi.",
-    image: "https://upload.wikimedia.org/wikipedia/en/0/0b/Your_Name_poster.jpg",
+    image: "https://images.unsplash.com/photo-1534893258523-157ad378bbbe?w=500",
     link: "https://www.crunchyroll.com/series/GG8803Q00/your-name"
   },
   {
@@ -77,12 +77,11 @@ const animeList = [
     genre: "Drama, Fantasy",
     rating: "4.9 ★",
     description: "Seorang mantan prajurit belajar memahami arti kata-kata dan emosi setelah perang berakhir.",
-    image: "https://upload.wikimedia.org/wikipedia/en/7/7d/Violet_Evergarden_poster.jpg",
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500",
     link: "https://www.crunchyroll.com/series/GK9X03R0V/violet-evergarden"
   }
 ];
 
-// Render daftar anime
 function renderAnime(list) {
   const container = document.getElementById('anime-list');
   container.innerHTML = '';
@@ -104,11 +103,9 @@ function renderAnime(list) {
     container.appendChild(card);
   });
 
-  // Update jumlah
   document.getElementById('result-count').textContent = `${list.length} anime ditemukan`;
 }
 
-// Filter berdasarkan genre
 document.getElementById('genre-filter').addEventListener('change', (e) => {
   const value = e.target.value;
   if (value === 'all') {
@@ -119,15 +116,17 @@ document.getElementById('genre-filter').addEventListener('change', (e) => {
   }
 });
 
-// Pencarian
 document.getElementById('search-anime').addEventListener('input', (e) => {
   const keyword = e.target.value.toLowerCase().trim();
-  const filtered = animeList.filter(a => 
-    a.title.toLowerCase().includes(keyword) ||
-    a.genre.toLowerCase().includes(keyword)
-  );
-  renderAnime(filtered);
+  if (keyword === '') {
+    renderAnime(animeList);
+  } else {
+    const filtered = animeList.filter(a => 
+      a.title.toLowerCase().includes(keyword) ||
+      a.genre.toLowerCase().includes(keyword)
+    );
+    renderAnime(filtered);
+  }
 });
 
-// Tampilkan semua saat halaman dimuat
 renderAnime(animeList);
