@@ -12,7 +12,7 @@ const animeList = [
     totalEpisode: "12 Episode",
     rating: "8.5",
     sumber: "Muse Indonesia",
-    img: "https://i.imgur.com/Ka8Qj3L.jpg",
+    img: "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
       { ep: 1, title: "Episode 1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38" },
@@ -42,7 +42,7 @@ const animeList = [
     totalEpisode: "12 Episode",
     rating: "8.4",
     sumber: "Lembu Indonesia",
-    img: "https://i.imgur.com/9ZbXQ6Y.jpg",
+    img: "https://cdn.myanimelist.net/images/anime/10/83845l.jpg",
     channel: "",
     episodes: [
       { ep: 1, title: "Episode 1", link: "" },
@@ -64,11 +64,25 @@ const animeList = [
 
 let filterGenre = 'all';
 
+// SEMUA ELEMEN UTAMA
+function getElements() {
+  return {
+    banner: document.querySelector('.banner-section'),
+    animeListSection: document.querySelector('.anime-section'),
+    sidebar: document.querySelector('.sidebar'),
+    mainLayout: document.querySelector('.main-layout'),
+    sectionHeading: document.getElementById('section-heading'),
+    genreFilters: document.querySelector('.genre-filters'),
+    resultCount: document.getElementById('result-count')
+  };
+}
+
 // TAMPILKAN DAFTAR ANIME
 function renderAnimeList(list) {
-  const container = document.getElementById('anime-list');
-  if (!container) return;
-  container.innerHTML = '';
+  const el = getElements();
+  if (!el.animeListSection) return;
+  
+  el.animeListSection.innerHTML = '';
 
   list.forEach(anime => {
     const card = document.createElement('div');
@@ -82,53 +96,56 @@ function renderAnimeList(list) {
       <p>${anime.tipe} • ${anime.tahun}</p>
     `;
     card.onclick = () => showDetail(anime);
-    container.appendChild(card);
+    el.animeListSection.appendChild(card);
   });
 
-  const countEl = document.getElementById('result-count');
-  if (countEl) countEl.textContent = `${list.length} anime`;
+  if (el.resultCount) el.resultCount.textContent = `${list.length} anime ditemukan`;
 }
 
 // TAMPILKAN DETAIL ANIME
 function showDetail(anime) {
-  const section = document.querySelector('.anime-section');
-  const sidebar = document.querySelector('.sidebar');
-  const mainLayout = document.querySelector('.main-layout');
-  const heading = document.getElementById('section-heading');
+  const el = getElements();
 
-  // Sembunyikan sidebar & judul
-  if (sidebar) sidebar.style.display = 'none';
-  if (mainLayout) mainLayout.style.gridTemplateColumns = '1fr';
-  if (heading) heading.style.display = 'none';
+  // SEMBUNYIKAN BANNER & SIDEBAR
+  if (el.banner) el.banner.style.display = 'none';
+  if (el.sidebar) el.sidebar.style.display = 'none';
+  if (el.mainLayout) el.mainLayout.style.gridTemplateColumns = '1fr';
+  if (el.sectionHeading) el.sectionHeading.style.display = 'none';
+  if (el.genreFilters) el.genreFilters.style.display = 'none';
 
-  // Tampilkan halaman detail
-  section.innerHTML = `
-    <div class="detail-wrap">
-      <button class="back-btn" id="backBtn">← Kembali ke Daftar</button>
+  // TAMPILKAN DETAIL SAJA
+  el.animeListSection.innerHTML = `
+    <div class="detail-page">
+      <button class="back-button" id="backBtn">← Kembali ke Daftar</button>
       
-      <div class="detail-header">
-        <div class="detail-poster">
-          <img src="${anime.img}" alt="${anime.titleJp}">
+      <div class="detail-container">
+        <div class="detail-left">
+          <img src="${anime.img}" alt="${anime.titleJp}" class="detail-poster">
         </div>
-        <div class="detail-info">
-          <h1>${anime.titleJp}</h1>
+        
+        <div class="detail-right">
+          <h1 class="detail-title">${anime.titleJp}</h1>
+          
           <div class="detail-meta">
             <span>⭐ ${anime.rating}</span>
             <span>${anime.tipe}</span>
             <span>${anime.tahun}</span>
             <span>⏱️ ${anime.durasi}</span>
           </div>
+          
           <div class="detail-genres">
-            ${anime.genre.map(g => `<span>${g}</span>`).join('')}
+            ${anime.genre.map(g => `<span class="genre-tag">${g}</span>`).join('')}
           </div>
+          
           <div class="detail-synopsis">
             <h3>Sinopsis</h3>
             <p>${anime.desc}</p>
           </div>
+          
           ${anime.channel ? `<a href="${anime.channel}" target="_blank" class="channel-link">📺 Buka Channel ${anime.sumber}</a>` : ''}
         </div>
       </div>
-
+      
       <div class="episodes-section">
         <h3>Daftar Episode</h3>
         <div class="episodes-grid">
@@ -141,32 +158,33 @@ function showDetail(anime) {
           `).join('')}
         </div>
       </div>
+      
+      <p class="source-note">Semua video disediakan oleh ${anime.sumber}</p>
     </div>
   `;
 
   // TOMBOL KEMBALI
-  document.getElementById('backBtn').onclick = goBack;
+  document.getElementById('backBtn').onclick = goBackToHome;
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// KEMBALI KE DAFTAR UTAMA
-function goBack() {
-  const section = document.querySelector('.anime-section');
-  const sidebar = document.querySelector('.sidebar');
-  const mainLayout = document.querySelector('.main-layout');
-  const heading = document.getElementById('section-heading');
+// KEMBALI KE BERANDA
+function goBackToHome() {
+  const el = getElements();
 
-  // Kembalikan tampilan semula
-  if (sidebar) sidebar.style.display = 'block';
-  if (mainLayout) mainLayout.style.gridTemplateColumns = '1fr 320px';
-  if (heading) heading.style.display = 'block';
+  // TAMPILKAN SEMUA YANG DISEMBUNYIKAN
+  if (el.banner) el.banner.style.display = 'block';
+  if (el.sidebar) el.sidebar.style.display = 'block';
+  if (el.mainLayout) el.mainLayout.style.gridTemplateColumns = '1fr 320px';
+  if (el.sectionHeading) el.sectionHeading.style.display = 'block';
+  if (el.genreFilters) el.genreFilters.style.display = 'flex';
 
   renderAnimeList(getFilteredList());
   renderSidebar();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-// AMBIL DATA SESUAI FILTER
+// FILTER GENRE
 function getFilteredList() {
   if (filterGenre === 'all') return animeList;
   return animeList.filter(a => a.genre.includes(filterGenre));
@@ -183,7 +201,7 @@ function renderSidebar() {
         <img src="${a.img}" alt="${a.titleJp}">
         <div class="info">
           <h4>${a.titleJp}</h4>
-          <p>${a.totalEpisode} • Baru</p>
+          <p>${a.totalEpisode} • Baru diperbarui</p>
         </div>
       </div>
     `).join('');
@@ -217,7 +235,7 @@ function renderSidebar() {
   }
 }
 
-// INISIALISASI SAAT HALAMAN DIMUAT
+// INISIALISASI
 document.addEventListener('DOMContentLoaded', () => {
   renderAnimeList(animeList);
   renderSidebar();
@@ -249,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
   }
 
-  // Banner buttons - buka Spy x Family
+  // Tombol banner buka Spy x Family
   document.getElementById('banner-watch')?.addEventListener('click', () => {
     showDetail(animeList[0]);
   });
