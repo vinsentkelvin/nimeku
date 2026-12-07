@@ -369,3 +369,66 @@ footer h2 {
     width: 100%;
   }
 }
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nimeku - Jelajahi informasi anime favoritmu.">
+  <title>Nimeku - Anime Discovery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">NIMEKU<span>.</span></a>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#anime">Jelajahi Anime</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR ANIME UNIVERSE</p>
+        <h1>Temukan Dunia<br><span>Anime Favoritmu.</span></h1>
+        <p>Jelajahi berbagai anime, cari judul favorit, dan temukan petualangan berikutnya.</p>
+        <a class="hero-button" href="#anime">Jelajahi Sekarang</a>
+      </div>
+    </section>
+
+    <section class="anime-section" id="anime">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE COLLECTION</p>
+          <h2>Jelajahi Anime</h2>
+        </div>
+        <p id="result-count"></p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="search-anime" placeholder="Cari judul anime...">
+        <select id="genre-filter">
+          <option value="all">Semua Genre</option>
+          <option value="Action">Action</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Adventure">Adventure</option>
+          <option value="Romance">Romance</option>
+          <option value="Drama">Drama</option>
+        </select>
+      </div>
+
+      <div class="anime-grid" id="anime-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="index.html">NIMEKU<span>.</span></a>
+    <p>Temukan anime favoritmu di Nimeku.</p>
+    <p>© 2026 Nimeku. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
