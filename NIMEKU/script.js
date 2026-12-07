@@ -1,140 +1,4 @@
-// === DAFTAR ANIME MUSE INDONESIA (Nama Jepang + Indonesia) ===
 const animeList = [
-  {
-    id: 1,
-    titleJp: "Hotaru no Yomeiri",
-    titleId: "Pernikahan Kunang-Kunang",
-    genre: "Romansa, Drama Sejarah",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Satoko, putri bangsawan yang mengidap penyakit mematikan, terpaksa menikah dengan pembunuh bayaran demi perlindungan.",
-    img: "images/hotaru-no-yomeiri.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Hotaru%20no%20Yomeiri",
-    episodes: [
-      { ep: 1, title: "Pertemuan yang Tak Direncanakan", link: "https://www.youtube.com/@MuseIndonesia/search?query=Hotaru%20no%20Yomeiri%20Episode%201" },
-      { ep: 2, title: "Janji Pernikahan", link: "https://www.youtube.com/@MuseIndonesia/search?query=Hotaru%20no%20Yomeiri%20Episode%202" }
-    ]
-  },
-  {
-    id: 2,
-    titleJp: "Kimetsu no Yaiba",
-    titleId: "Demon Slayer",
-    genre: "Aksi, Petualangan, Fantasi Gelap",
-    status: "Tayang Terbaru",
-    totalEpisodes: "Berlanjut",
-    desc: "Tanjiro Kamado berjuang melawan iblis untuk menyembuhkan adiknya yang berubah menjadi iblis.",
-    img: "images/kimetsu-no-yaiba.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Kimetsu%20no%20Yaiba",
-    episodes: [
-      { ep: 1, title: "Saudara", link: "https://www.youtube.com/@MuseIndonesia/search?query=Kimetsu%20no%20Yaiba%20Episode%201" },
-      { ep: 2, title: "Pemburu Iblis", link: "https://www.youtube.com/@MuseIndonesia/search?query=Kimetsu%20no%20Yaiba%20Episode%202" }
-    ]
-  },
-  {
-    id: 3,
-    titleJp: "Tantei wa Mou, Shindeiru. S2",
-    titleId: "Detektif Sudah Mati Musim 2",
-    genre: "Misteri, Komedi, Romansa",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Setelah kepergian Siesta, kehidupan Kimihiko kembali berubah. Misteri baru datang menghampirinya.",
-    img: "images/tantei-wa-mou-shindeiru.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Tantei%20wa%20Mou%20Shindeiru",
-    episodes: [
-      { ep: 1, title: "Kehidupan yang Tenang Sementara", link: "https://www.youtube.com/@MuseIndonesia/search?query=Tantei%20wa%20Mou%20Shindeiru%20S2%20Episode%201" },
-      { ep: 2, title: "Gadis Misterius", link: "https://www.youtube.com/@MuseIndonesia/search?query=Tantei%20wa%20Mou%20Shindeiru%20S2%20Episode%202" }
-    ]
-  },
-  {
-    id: 4,
-    titleJp: "Sekai Saikyou no Majo, Hajimemashita",
-    titleId: "Penyihir Terkuat Mulai dari Nol",
-    genre: "Fantasi, Petualangan, Komedi",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Lorna, penyihir terkuat yang diusir dari desanya, memulai petualangan baru di dunia luar.",
-    img: "images/sekaisaikyounomajo.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Sekai%20Saikyou%20no%20Majo",
-    episodes: [
-      { ep: 1, title: "Diusir, Petualangan Dimulai", link: "https://www.youtube.com/@MuseIndonesia/search?query=Sekai%20Saikyou%20no%20Majo%20Episode%201" },
-      { ep: 2, title: "Kota Pertama", link: "https://www.youtube.com/@MuseIndonesia/search?query=Sekai%20Saikyou%20no%20Majo%20Episode%202" }
-    ]
-  },
-  {
-    id: 5,
-    titleJp: "Yomi no Tsugai",
-    titleId: "Pewaris Dunia Bawah",
-    genre: "Fantasi, Aksi, Petualangan",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Kembar Yuru dan Asa hidup di desa terisolasi. Takdir berubah saat sesuatu dari luar masuk.",
-    img: "images/yomi-no-tsugai.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Yomi%20no%20Tsugai",
-    episodes: [
-      { ep: 1, title: "Desa yang Terisolasi", link: "https://www.youtube.com/@MuseIndonesia/search?query=Yomi%20no%20Tsugai%20Episode%201" },
-      { ep: 2, title: "Sesuatu dari Luar", link: "https://www.youtube.com/@MuseIndonesia/search?query=Yomi%20no%20Tsugai%20Episode%202" }
-    ]
-  },
-  {
-    id: 6,
-    titleJp: "MARRIAGETOXIN",
-    titleId: "Racun Pernikahan",
-    genre: "Aksi, Komedi Romantis",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Agen rahasia menikah dengan putri musuh untuk misi penyamaran yang berubah jadi nyata.",
-    img: "images/marriage-toxin.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=MARRIAGETOXIN",
-    episodes: [
-      { ep: 1, title: "Misi Pernikahan Dimulai", link: "https://www.youtube.com/@MuseIndonesia/search?query=MARRIAGETOXIN%20Episode%201" },
-      { ep: 2, title: "Kehidupan Bersama", link: "https://www.youtube.com/@MuseIndonesia/search?query=MARRIAGETOXIN%20Episode%202" }
-    ]
-  },
-  {
-    id: 7,
-    titleJp: "Sasaki to Pii-chan S2",
-    titleId: "Sasaki dan Pii-chan Musim 2",
-    genre: "Isekai, Komedi, Petualangan",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Pekerja kantoran dan burung beo ajaibnya berpetualang di antara dua dunia.",
-    img: "images/sasaki-to-pii-chan.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Sasaki%20to%20Pii-chan",
-    episodes: [
-      { ep: 1, title: "Kehidupan Kembali Normal", link: "https://www.youtube.com/@MuseIndonesia/search?query=Sasaki%20to%20Pii-chan%20S2%20Episode%201" },
-      { ep: 2, title: "Masalah Baru", link: "https://www.youtube.com/@MuseIndonesia/search?query=Sasaki%20to%20Pii-chan%20S2%20Episode%202" }
-    ]
-  },
-  {
-    id: 8,
-    titleJp: "Toaru Anbu no ITEM",
-    titleId: "UNIT ITEM: Sisi Gelap Kota Akademi",
-    genre: "Aksi, Fantasi Ilmiah",
-    status: "Sedang Tayang",
-    totalEpisodes: 12,
-    desc: "Empat gadis elit menjalankan misi rahasia di bawah Kota Akademi.",
-    img: "images/toaru-anbu-no-item.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Toaru%20Anbu%20no%20ITEM",
-    episodes: [
-      { ep: 1, title: "Anggota Baru", link: "https://www.youtube.com/@MuseIndonesia/search?query=Toaru%20Anbu%20no%20ITEM%20Episode%201" },
-      { ep: 2, title: "Misi Pertama", link: "https://www.youtube.com/@MuseIndonesia/search?query=Toaru%20Anbu%20no%20ITEM%20Episode%202" }
-    ]
-  },
-  {
-    id: 9,
-    titleJp: "Frieren: Beyond Journey's End",
-    titleId: "Frieren: Perjalanan Berakhir",
-    genre: "Petualangan, Drama, Fantasi",
-    status: "Tayang Lengkap",
-    totalEpisodes: 28,
-    desc: "Seorang elf penyihir menapaki perjalanan memahami arti waktu dan kehidupan.",
-    img: "images/frieren.jpg",
-    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Frieren",
-    episodes: [
-      { ep: 1, title: "Akhir Perjalanan", link: "https://www.youtube.com/@MuseIndonesia/search?query=Frieren%20Episode%201" },
-      { ep: 2, title: "Permintaan Terakhir", link: "https://www.youtube.com/@MuseIndonesia/search?query=Frieren%20Episode%202" }
-    ]
-  },
   {
     id: 10,
     titleJp: "Spy x Family",
@@ -146,14 +10,24 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family%20Episode%201" },
-      { ep: 2, title: "Temu Pertama", link: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family%20Episode%202" }
+      { 
+        ep: 1, 
+        title: "Operasi Strix", 
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"  // ← GANTI DENGAN LINK EMBED ASLI
+      },
+      { 
+        ep: 2, 
+        title: "Temu Pertama", 
+        embedUrl: "https://www.youtube.com/embed/VIDEO_ID_EPISODE_2"  // ← GANTI DENGAN LINK EMBED ASLI
+      }
     ]
   }
+  
+  // === TAMBAH ANIME LAIN DI SINI DENGAN POLA SAMA ===
 ];
 
-// === FUNGSI MENAMPILKAN DAFTAR ANIME ===
 let animeTerpilih = null;
+let videoTerbuka = null;
 
 function tampilkanDaftarAnime(list) {
   const wadah = document.getElementById('anime-list');
@@ -178,14 +52,12 @@ function tampilkanDaftarAnime(list) {
       </div>
     `;
     wadah.appendChild(kartu);
-    
     kartu.querySelector('.anime-cover').addEventListener('click', () => bukaDetailAnime(anime.id));
   });
   
   document.getElementById('result-count').textContent = `${list.length} anime ditemukan`;
 }
 
-// === BUKA DETAIL & DAFTAR EPISODE ===
 function bukaDetailAnime(id) {
   animeTerpilih = animeList.find(a => a.id === id);
   if (!animeTerpilih) return;
@@ -207,24 +79,28 @@ function bukaDetailAnime(id) {
         <span style="background:${animeTerpilih.status === 'Sedang Tayang' ? '#34d399' : '#6366f1'}; color:#0f172a; font-size:0.8rem; padding:3px 10px; border-radius:12px;">${animeTerpilih.status}</span>
         <p style="margin-top:12px; color:#d1d5db;">${animeTerpilih.desc}</p>
         <p style="margin-top:8px; color:#9ca3af;">Total Episode: ${animeTerpilih.totalEpisodes}</p>
-        <a href="${animeTerpilih.channel}" target="_blank" style="display:inline-block; margin-top:12px; background:#ff0000; color:white; padding:8px 16px; border-radius:6px; text-decoration:none; font-size:0.9rem;">▶ Buka Channel Muse Indonesia</a>
+        <a href="${animeTerpilih.channel}" target="_blank" style="display:inline-block; margin-top:12px; background:#ff0000; color:white; padding:8px 16px; border-radius:6px; text-decoration:none; font-size:0.9rem;">📺 Channel Muse Indonesia</a>
       </div>
     </div>
     
-    <div style="grid-column:1/-1;">
-      <h3 style="margin-bottom:15px;">📺 Daftar Episode</h3>
+    <div style="grid-column:1/-1;" id="kotak-video">
+      <!-- Pemutar video akan muncul di sini saat diklik episode -->
+    </div>
+    
+    <div style="grid-column:1/-1; margin-top:20px;">
+      <h3 style="margin-bottom:15px;">📺 Daftar Episode — Klik untuk Tonton</h3>
       <div style="display:flex; flex-direction:column; gap:10px;" id="daftar-episode">
-        ${animeTerpilih.episodes.map(ep => `
-          <a href="${ep.link}" target="_blank" style="display:flex; align-items:center; gap:15px; background:#1e293b; padding:12px 16px; border-radius:8px; text-decoration:none; color:inherit;">
+        ${animeTerpilih.episodes.map((ep, idx) => `
+          <div data-ep="${idx}" style="cursor:pointer; display:flex; align-items:center; gap:15px; background:#1e293b; padding:12px 16px; border-radius:8px; transition:background 0.2s;" class="baris-episode">
             <span style="background:#3b82f6; color:white; min-width:40px; height:40px; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:bold;">${ep.ep}</span>
             <div style="flex:1;">
               <p style="font-weight:500; margin:0;">${ep.title}</p>
-              <p style="font-size:0.8rem; color:#9ca3af; margin:4px 0 0 0;">Klik untuk tonton di YouTube</p>
+              <p style="font-size:0.8rem; color:#9ca3af; margin:4px 0 0 0;">Klik untuk mainkan video</p>
             </div>
             <span style="color:#34d399;">▶ Tonton</span>
-          </a>
+          </div>
         `).join('')}
-        <p style="text-align:center; color:#6b7280; font-size:0.85rem; margin-top:10px;">Episode baru akan ditambahkan setiap minggu. Nyalakan lonceng di channel Muse Indonesia!</p>
+        <p style="text-align:center; color:#6b7280; font-size:0.85rem; margin-top:10px;">Video dari channel resmi <strong>Muse Indonesia</strong> di YouTube. Semua hak cipta milik Muse Indonesia.</p>
       </div>
     </div>
   `;
@@ -232,10 +108,37 @@ function bukaDetailAnime(id) {
   document.getElementById('kembali-btn').addEventListener('click', () => {
     tampilkanDaftarAnime(animeList);
     animeTerpilih = null;
+    videoTerbuka = null;
+  });
+  
+  // Tambah klik untuk setiap baris episode
+  animeTerpilih.episodes.forEach((ep, idx) => {
+    const baris = document.querySelector(`.baris-episode[data-ep="${idx}"]`);
+    if (baris) {
+      baris.addEventListener('click', () => bukaVideo(ep.embedUrl, ep.title));
+    }
   });
 }
 
-// === FILTER & PENCARIAN ===
+function bukaVideo(embedUrl, judul) {
+  const kotakVideo = document.getElementById('kotak-video');
+  kotakVideo.innerHTML = `
+    <div style="background:#1e293b; padding:20px; border-radius:10px; margin-bottom:25px;">
+      <h4 style="margin-bottom:12px; color:#e0e7ff;">▶ ${judul}</h4>
+      <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px;">
+        <iframe 
+          src="${embedUrl}?rel=0" 
+          style="position:absolute; top:0; left:0; width:100%; height:100%; border:none;"
+          allowfullscreen 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+        </iframe>
+      </div>
+      <p style="margin-top:10px; font-size:0.8rem; color:#9ca3af;">Sumber video: Muse Indonesia • Klik video untuk buka di YouTube</p>
+    </div>
+  `;
+  window.scrollTo({ top: kotakVideo.offsetTop - 20, behavior: 'smooth' });
+}
+
 document.getElementById('genre-filter').addEventListener('change', function() {
   if (animeTerpilih) return;
   const nilai = this.value;
@@ -254,5 +157,4 @@ document.getElementById('search-anime').addEventListener('input', function() {
   tampilkanDaftarAnime(hasil);
 });
 
-// === MULAI ===
 document.addEventListener('DOMContentLoaded', () => tampilkanDaftarAnime(animeList));
