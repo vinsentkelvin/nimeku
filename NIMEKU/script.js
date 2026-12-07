@@ -19,7 +19,7 @@ const animeList = [
     simpanCount: "128",
     kunjungan: "52,6 rb kunjungan",
     desc: "Seorang mata-mata terampil bernama Twilight ditugaskan untuk menjalankan misi rahasia kelas kakap, Operasi Strix. Dia harus menyelidiki rencana seorang pria berbahaya yang dapat mengancam perdamaian antara Negara Timur dan Negara Barat. Saat melaksanakan misi tersebut, Twilight diharuskan mempunyai istri dan anak palsu agar dapat mendekati targetnya, Donovan Desmond. Namun, istri dan anak palsu Twilight bukanlah sembarang orang, bahkan mereka bisa dikategorikan sebagai orang berbahaya. Istrinya yang bernama Yor merupakan seorang pembunuh, sedangkan anak perempuannya Anya adalah seorang telepati. Mereka bertiga menjadi keluarga palsu dan tinggal bersama sambil merahasiakan identitas masing-masing. Lantas, bagaimana kelanjutannya? Apakah identitas mereka akan terkuak seiring berjalannya waktu?",
-    sumber: "MUSE INDONESIA",
+    sumber: "Muse Indonesia",
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
@@ -36,44 +36,44 @@ const animeList = [
       { ep: 11, title: "EPISODE 11 S1", link: "https://www.youtube.com/watch?v=w4QpayF4Oxc", dubInfo: "🎙️ Dubbing Indonesia" },
       { ep: 12, title: "EPISODE 12 S1", link: "https://www.youtube.com/watch?v=Je4x1zHRd3o", dubInfo: "🎙️ Dubbing Indonesia" }
     ]
+  },
+  {
+    id: 1,
+    titleJp: "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+    titleId: "Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan",
+    pageTitle: "Nonton Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan Subtitle Indonesia",
+    genre: ["Fantasi", "Seinen"],
+    status: "Sedang Tayang",
+    tahun: "2026",
+    durasi: "24 min",
+    tipe: "TV",
+    kualitas: "HD",
+    totalEpisode: "12 Episode",
+    rating: "9.5",
+    penilaian: "1.122.981 penonton",
+    simpanCount: "8.187",
+    kunjungan: "1,1 rb kunjungan",
+    desc: "Seorang pemuda meminjam kekuatan sihir yang luar biasa besar, namun ada harga yang harus dibayar — secara cicilan. Setiap kali menggunakan sihir, tagihannya datang mendekat. Sebuah kisah tentang utang sihir dan perjuangan melawan takdir.",
+    sumber: "Muse Indonesia",
+    img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
+    channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
+    episodes: [
+      { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Takarir Indonesia" },
+      { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Takarir Indonesia" }
+    ]
   }
 ];
-{
-  id: 1,
-  titleJp: "Kashita Maryoku wa Revo Barai de Kyousei Choushuu Sub Indo",
-  titleId: "Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan",
-  pageTitle: "Nonton Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan Subtitle Indonesia",
-  genre: ["Fantasi", "Seinen"],
-  status: "Sedang Tayang",
-  tahun: "2026",
-  durasi: "24 min",
-  tipe: "TV",
-  kualitas: "HD",
-  totalEpisode: "12 Episode",
-  rating: "9.5",
-  penilaian: "1.122.981 penonton",
-  simpanCount: "8.187",
-  kunjungan: "1,1 rb kunjungan",
-  desc: "Seorang pemuda meminjam kekuatan sihir yang luar biasa besar, namun ada harga yang harus dibayar — secara cicilan. Setiap kali menggunakan sihir, tagihannya datang mendekat. Sebuah kisah tentang utang sihir dan perjuangan melawan takdir.",
-  sumber: "Muse Indonesia",
-  img: "https://i.postimg.cc/TAK_GAMBAR_DI_SINI.jpg",
-  channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
-  episodes: [
-    { ep: 1, title: "EPISODE 01 — Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Takarir Indonesia" },
-    { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Takarir Indonesia" }
-  ]
-}
 
 // ==============================================
-// KODE TAMPILAN
+// KODE TAMPILAN - JANGAN DIUBAH
 // ==============================================
 let animeTerpilih = null;
 
@@ -122,7 +122,6 @@ function bukaDetailAnime(id) {
       </p>
     </div>
 
-    <!-- POSTER + INFO UTAMA -->
     <div style="grid-column:1/-1; display:flex; flex-wrap:wrap; gap:30px; margin-bottom:40px;">
       <div style="flex:0 0 260px;">
         <img src="${animeTerpilih.img}" alt="${animeTerpilih.titleId}" style="width:100%; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,0.3);">
@@ -153,15 +152,13 @@ function bukaDetailAnime(id) {
           <span style="font-size:0.85rem; color:#6b7280;">👁️ ${animeTerpilih.kunjungan}</span>
         </div>
         
-        <!-- SINOPSIS -->
         <div style="margin-bottom:25px;">
           <h3 style="font-size:1rem; color:#e0e7ff; margin:0 0 10px 0;">Sinopsis</h3>
           <p style="color:#9ca3af; font-size:0.9rem; line-height:1.7; margin:0;">${animeTerpilih.desc}</p>
           <p style="font-size:0.8rem; color:#6b7280; margin-top:8px;">(Source: ${animeTerpilih.sumber})</p>
         </div>
         
-        <!-- RATING -->
-        <div style="background:#1e1b4b; padding:20px; border-radius:8px; border:1px solid:#312e81;">
+        <div style="background:#1e1b4b; padding:20px; border-radius:8px; border:1px solid #312e81;">
           <h3 style="font-size:0.95rem; color:#ddd6fe; margin:0 0 12px 0;">⭐ Rating Pengguna</h3>
           <div style="display:flex; align-items:center; gap:15px; margin-bottom:15px;">
             <span style="font-size:2rem; font-weight:bold; color:#facc15;">${animeTerpilih.rating}</span>
@@ -175,18 +172,16 @@ function bukaDetailAnime(id) {
       </div>
     </div>
 
-    <!-- CHANNEL BUTTON -->
     <div style="grid-column:1/-1; margin-bottom:25px;">
       <a href="${animeTerpilih.channel}" target="_blank" style="display:inline-block; background:#ff0000; color:white; padding:10px 24px; border-radius:6px; text-decoration:none; font-weight:500; font-size:0.95rem;">📺 Buka Channel Muse Indonesia</a>
     </div>
 
-    <!-- DAFTAR EPISODE -->
     <div style="grid-column:1/-1;">
       <h3 style="font-size:1.1rem; color:#e0e7ff; margin-bottom:15px;">📺 Daftar Episode — Klik untuk Tonton</h3>
       <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:10px;">
         ${animeTerpilih.episodes.map(ep => `
           <a href="${ep.link}" target="_blank" style="display:flex; align-items:center; gap:12px; background:#1e1b4b; padding:12px 16px; border-radius:6px; text-decoration:none; color:inherit; border:1px solid #312e81; transition:all 0.2s;" 
-             onmouseover="this.style.background:#2e2767'; this.style.borderColor='#4c43b3'" 
+             onmouseover="this.style.background='#2e2767'; this.style.borderColor='#4c43b3'" 
              onmouseout="this.style.background='#1e1b4b'; this.style.borderColor='#312e81'">
             <span style="background:#7c3aed; color:white; min-width:36px; height:36px; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:bold; font-size:0.9rem;">${ep.ep}</span>
             <div style="flex:1; min-width:0;">
