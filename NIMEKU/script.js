@@ -13,8 +13,9 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/watch?v=ftYlLDRjh38", dubInfo: "🎙️ Dubbing Indonesia" },
-      { ep: 2, title: "Temu Pertama", link: "https://www.youtube.com/watch?v=GANTI_LINK_VIDEO_EPISODE_2", dubInfo: "🎙️ Dubbing Indonesia" }
+      { ep: 1, title: "EPISODE 1 S1", link: "https://www.youtube.com/watch?v=ftYlLDRjh38", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 2, title: "EPISODE 2 S1", link: "https://www.youtube.com/watch?v=wOHVFHTYoSA&list", dubInfo: "🎙️ Dubbing Indonesia" }
+            { ep: 3, title: "EPISODE 3 S1", link: "https://www.youtube.com/watch?v=piq46ZRYSwk&list", dubInfo: "🎙️ Dubbing Indonesia" }
     ]
   }
 ];
