@@ -1,3 +1,6 @@
+// ==============================================
+// DAFTAR ANIME - MUDAH DITAMBAH & DIUBAH
+// ==============================================
 const animeList = [
   {
     id: 10,
@@ -16,6 +19,9 @@ const animeList = [
   }
 ];
 
+// ==============================================
+// KODE TAMPILAN - JANGAN DIUBAH
+// ==============================================
 let animeTerpilih = null;
 
 function tampilkanDaftarAnime(list) {
@@ -91,8 +97,8 @@ function bukaDetailAnime(id) {
     <div id="tempat-video" style="grid-column:1/-1; margin-top:25px; display:none;"></div>
     
     <p style="grid-column:1/-1; text-align:center; color:#6b7280; font-size:0.8rem; margin-top:15px;">
-      ⚠️ Jika video tidak bisa diputar (Error 153), itu karena Muse Indonesia memblokir penanaman di situs lain. 
-      <a href="https://www.youtube.com/watch?v=${animeTerpilih.episodes[0].videoId}" target="_blank" style="color:#60a5fa;">Buka langsung di YouTube</a>
+      Sumber video: <strong>Muse Indonesia</strong> • 
+      <a href="${animeTerpilih.channel}" target="_blank" style="color:#60a5fa;">Buka Channel YouTube ↗</a>
     </p>
   `;
   
@@ -112,15 +118,14 @@ function bukaDetailAnime(id) {
             <h4 style="margin-bottom:12px; color:#e0e7ff;">▶ ${ep.title}</h4>
             <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px;">
               <iframe 
-                src="https://www.youtube.com/embed/${ep.videoId}?rel=0&modestbranding=1"
+                src="https://www.youtube.com/embed/${ep.videoId}?rel=0&modestbranding=1&list=0"
                 style="position:absolute; top:0; left:0; width:100%; height:100%; border:none;"
                 allowfullscreen 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
               </iframe>
             </div>
             <p style="margin-top:10px; font-size:0.8rem; color:#9ca3af;">
-              Sumber: Muse Indonesia • 
-              <a href="https://www.youtube.com/watch?v=${ep.videoId}" target="_blank" style="color:#60a5fa;">Buka di YouTube ↗</a>
+              <a href="https://www.youtube.com/watch?v=${ep.videoId}" target="_blank" style="color:#60a5fa;">🔗 Buka di YouTube</a>
             </p>
           </div>
         `;
