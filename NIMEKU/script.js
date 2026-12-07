@@ -1,11 +1,10 @@
-// Data Anime dengan poster yang relevan
 const animeList = [
   {
     title: "Solo Leveling",
     genre: "Action, Fantasy",
     rating: "4.8 ★",
     desc: "Sung Jin-Woo, hunter terlemah, mendapat kemampuan naik level tanpa batas.",
-    img: "https://i.imgur.com/6QZ8X3W.jpg",
+    img: "https://images.unsplash.com/photo-1560972550-aba3455b5564?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GH7H03Q20/solo-leveling"
   },
   {
@@ -13,153 +12,148 @@ const animeList = [
     genre: "Action, Adventure",
     rating: "4.9 ★",
     desc: "Tanjiro berjuang melawan iblis untuk menyembuhkan adiknya.",
-    img: "https://i.imgur.com/kC9z7L9.jpg",
+    img: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GY5903R0R/demon-slayer-kimetsu-no-yaiba"
   },
   {
     title: "Attack on Titan",
     genre: "Action, Drama",
     rating: "4.8 ★",
-    desc: "Manusia bertahan hidup dari ancaman raksasa misterius.",
-    img: "https://i.imgur.com/8sNx2Q9.jpg",
+    desc: "Manusia bertahan hidup dari serangan raksasa misterius.",
+    img: "https://images.unsplash.com/photo-1518161562075-ae951f078439?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GY8VEQ95EY/attack-on-titan"
   },
   {
     title: "Frieren",
     genre: "Adventure, Drama",
     rating: "4.9 ★",
-    desc: "Perjalanan seorang elf memahami arti waktu dan kehidupan.",
-    img: "https://i.imgur.com/dB7gF9A.jpg",
+    desc: "Perjalanan seorang elf memahami arti kehidupan.",
+    img: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GG5H5XQ3D/frieren-beyond-journeys-end"
   },
   {
     title: "One Piece",
     genre: "Adventure, Comedy",
     rating: "4.7 ★",
-    desc: "Petualangan Luffy dan kru mencari harta legendaris One Piece.",
-    img: "https://i.imgur.com/9tG6h0M.jpg",
+    desc: "Luffy dan kru mencari harta legendaris, One Piece.",
+    img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GY9X03R9R/one-piece"
   },
   {
     title: "Jujutsu Kaisen",
     genre: "Action, Fantasy",
     rating: "4.8 ★",
-    desc: "Yuji Itadori melawan kutukan yang mengancam dunia.",
-    img: "https://i.imgur.com/4eR2dX1.jpg",
+    desc: "Yuji melawan kutukan yang mengancam dunia.",
+    img: "https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GEXH3WX0R/jujutsu-kaisen"
   },
   {
     title: "Spy x Family",
     genre: "Comedy, Action",
     rating: "4.8 ★",
-    desc: "Mata-mata membuat keluarga palsu, tapi semua punya rahasia.",
-    img: "https://i.imgur.com/7wQ1Y3b.jpg",
+    desc: "Mata-mata membuat keluarga palsu untuk misi rahasia.",
+    img: "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/G9X03R9S9/spy-x-family"
   },
   {
     title: "Your Name",
     genre: "Romance, Fantasy",
     rating: "4.9 ★",
-    desc: "Dua orang yang belum pernah bertemu saling bertukar tubuh.",
-    img: "https://i.imgur.com/5sT7Z1c.jpg",
+    desc: "Dua jiwa yang saling terhubung di mimpi.",
+    img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GG8803Q00/your-name"
   },
   {
     title: "Violet Evergarden",
-    genre: "Drama, Slice of Life",
+    genre: "Drama, Fantasy",
     rating: "4.9 ★",
-    desc: "Seorang mantan prajurit belajar arti kata 'cinta'.",
-    img: "https://i.imgur.com/3xV8Y4e.jpg",
+    desc: "Belajar memahami arti kata-kata dan perasaan.",
+    img: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=600&fit=crop",
     link: "https://www.crunchyroll.com/series/GK9X03R0V/violet-evergarden"
   }
 ];
 
-// Tampilkan daftar anime
-function renderAnime() {
-  const container = document.getElementById('anime-list');
-  if (!container) return;
-  container.innerHTML = '';
+function tampilkanSemua() {
+  const wadah = document.getElementById('anime-list');
+  if (!wadah) return;
+  wadah.innerHTML = '';
   
   animeList.forEach(anime => {
-    const card = document.createElement('div');
-    card.className = 'anime-card';
-    card.innerHTML = `
+    const kartu = document.createElement('div');
+    kartu.className = 'anime-card';
+    kartu.innerHTML = `
       <a href="${anime.link}" target="_blank" rel="noopener">
         <img src="${anime.img}" alt="${anime.title}" loading="lazy">
         <div class="anime-info">
           <h3>${anime.title}</h3>
-          <p style="color: #a5b4fc; font-size: 0.85rem; margin: 4px 0;">${anime.genre}</p>
+          <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
-          <p style="margin-top: 8px; font-weight: bold;">${anime.rating}</p>
+          <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
         </div>
       </a>
     `;
-    container.appendChild(card);
+    wadah.appendChild(kartu);
   });
   
-  document.getElementById('result-count').textContent = `${animeList.length} anime ditemukan`;
+  document.getElementById('result-count').textContent = animeList.length + ' anime ditemukan';
 }
 
-// Filter genre
+document.addEventListener('DOMContentLoaded', tampilkanSemua);
+
 document.getElementById('genre-filter').addEventListener('change', function() {
-  const value = this.value;
-  const container = document.getElementById('anime-list');
-  container.innerHTML = '';
+  const nilai = this.value;
+  const wadah = document.getElementById('anime-list');
+  wadah.innerHTML = '';
   
-  let filtered = value === 'all' ? animeList : animeList.filter(a => a.genre.includes(value));
+  let hasil = nilai === 'all' ? animeList : animeList.filter(a => a.genre.includes(nilai));
   
-  filtered.forEach(anime => {
-    const card = document.createElement('div');
-    card.className = 'anime-card';
-    card.innerHTML = `
+  hasil.forEach(anime => {
+    const kartu = document.createElement('div');
+    kartu.className = 'anime-card';
+    kartu.innerHTML = `
       <a href="${anime.link}" target="_blank" rel="noopener">
         <img src="${anime.img}" alt="${anime.title}" loading="lazy">
         <div class="anime-info">
           <h3>${anime.title}</h3>
-          <p style="color: #a5b4fc; font-size: 0.85rem; margin: 4px 0;">${anime.genre}</p>
+          <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
-          <p style="margin-top: 8px; font-weight: bold;">${anime.rating}</p>
+          <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
         </div>
       </a>
     `;
-    container.appendChild(card);
+    wadah.appendChild(kartu);
   });
   
-  document.getElementById('result-count').textContent = `${filtered.length} anime ditemukan`;
+  document.getElementById('result-count').textContent = hasil.length + ' anime ditemukan';
 });
 
-// Pencarian
 document.getElementById('search-anime').addEventListener('input', function() {
-  const keyword = this.value.toLowerCase().trim();
-  const container = document.getElementById('anime-list');
-  container.innerHTML = '';
+  const kata = this.value.toLowerCase().trim();
+  const wadah = document.getElementById('anime-list');
+  wadah.innerHTML = '';
   
-  let filtered = keyword === '' 
-    ? animeList 
-    : animeList.filter(a => 
-        a.title.toLowerCase().includes(keyword) || 
-        a.genre.toLowerCase().includes(keyword)
-      );
+  let hasil = kata === '' ? animeList : animeList.filter(a => 
+    a.title.toLowerCase().includes(kata) || a.genre.toLowerCase().includes(kata)
+  );
   
-  filtered.forEach(anime => {
-    const card = document.createElement('div');
-    card.className = 'anime-card';
-    card.innerHTML = `
+  hasil.forEach(anime => {
+    const kartu = document.createElement('div');
+    kartu.className = 'anime-card';
+    kartu.innerHTML = `
       <a href="${anime.link}" target="_blank" rel="noopener">
         <img src="${anime.img}" alt="${anime.title}" loading="lazy">
         <div class="anime-info">
           <h3>${anime.title}</h3>
-          <p style="color: #a5b4fc; font-size: 0.85rem; margin: 4px 0;">${anime.genre}</p>
+          <p style="color:#a5b4fc; font-size:0.85rem;">${anime.genre}</p>
           <p>${anime.desc}</p>
-          <p style="margin-top: 8px; font-weight: bold;">${anime.rating}</p>
+          <p style="margin-top:8px; font-weight:bold;">${anime.rating}</p>
         </div>
       </a>
     `;
-    container.appendChild(card);
+    wadah.appendChild(kartu);
   });
   
-  document.getElementById('result-count').textContent = `${filtered.length} anime ditemukan`;
+  document.getElementById('result-count').textContent = hasil.length + ' anime ditemukan';
 });
 
-// Jalankan saat halaman siap
-document.addEventListener('DOMContentLoaded', renderAnime);
+tampilkanSemua();
