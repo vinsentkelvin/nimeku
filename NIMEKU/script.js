@@ -9,7 +9,7 @@ const animeList = [
     genre: "Komedi, Aksi, Romansa",
     status: "Tayang Lengkap",
     totalEpisodes: "Berlanjut",
-    desc: "Mata-mata, pembunuh, dan pembaca pikiran — keluarga palsu yang penuh kehangatan.",
+    desc: "Pada tahun 2022 ini anime Spy X Family sedang ramai diperbincangkan di kalangan pecinta anime. Anime tersebut merupakan serial adaptasi manga dengan judul serupa karya Tatsuya Endo.  Sesuai judulnya, anime ini mengusung tema mata-mata yang diberi misi rahasia",
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
