@@ -7,8 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- HEADER -->
     <header class="header">
         <div class="container">
             <a href="#" class="logo">Nimeku</a>
@@ -23,7 +21,6 @@
         </div>
     </header>
 
-    <!-- BANNER UTAMA -->
     <section class="banner-section">
         <div class="container">
             <div class="banner-container">
@@ -33,15 +30,14 @@
                         <h2 id="banner-title">Frieren: Beyond Journey's End</h2>
                         <p class="banner-meta">⭐ 9.1 • TV Series • 2023 • 28 menit</p>
                         <p id="banner-desc">Setelah Raja Iblis tumbang, pahlawan yang menempuh perjalanan ribuan tahun masih memiliki sihir yang belum selesai. Ini adalah kisah tentang perjalanan pulang yang tak pernah berakhir.</p>
-                        <button class="banner-btn">▶ Mulai Nonton</button>
-                        <button class="banner-btn secondary">Detail Anime</button>
+                        <button class="banner-btn" id="banner-watch">▶ Mulai Nonton</button>
+                        <button class="banner-btn secondary" id="banner-detail">Detail Anime</button>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FILTER GENRE CEPAT -->
     <section class="filter-section">
         <div class="container">
             <div class="quick-genres">
@@ -57,27 +53,21 @@
         </div>
     </section>
 
-    <!-- KONTEN UTAMA -->
     <main class="main-content">
         <div class="container main-layout">
-            <!-- DAFTAR ANIME -->
             <section class="anime-section">
                 <h2 class="section-title">
-                    <span>Sedang Tayang</span>
+                    <span id="section-heading">Sedang Tayang</span>
                     <span id="result-count" class="count-info"></span>
                 </h2>
                 <div id="anime-list" class="anime-grid"></div>
             </section>
 
-            <!-- SIDEBAR -->
             <aside class="sidebar">
-                <!-- UPDATE TERBARU -->
                 <div class="sidebar-widget">
                     <h3 class="section-title">Update Terbaru <a href="#" class="see-all">Lihat semua →</a></h3>
                     <div id="update-terbaru" class="update-list"></div>
                 </div>
-
-                <!-- SKOR TERTINGGI -->
                 <div class="sidebar-widget">
                     <h3 class="section-title">Skor Tertinggi</h3>
                     <div id="top-rated" class="top-list"></div>
