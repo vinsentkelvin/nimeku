@@ -1,5 +1,5 @@
 // ==============================================
-// DAFTAR ANIME - MUDAH DITAMBAH & DIUBAH
+// DAFTAR ANIME
 // ==============================================
 const animeList = [
   {
@@ -13,8 +13,8 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "Operasi Strix", videoId: "ftYlLDRjh38&list" },
-      { ep: 2, title: "Temu Pertama", videoId: "wOHVFHTYoSA&list" }
+      { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/watch?v=ftYlLDRjh38" },
+      { ep: 2, title: "Temu Pertama", link: "https://www.youtube.com/watch?v=GANTI_LINK_VIDEO_EPISODE_2" }
     ]
   }
 ];
@@ -81,57 +81,29 @@ function bukaDetailAnime(id) {
     <div style="grid-column:1/-1; margin-top:20px;">
       <h3 style="margin-bottom:15px;">📺 Daftar Episode — Klik untuk Tonton</h3>
       <div style="display:flex; flex-direction:column; gap:10px;">
-        ${animeTerpilih.episodes.map((ep, idx) => `
-          <div data-idx="${idx}" class="baris-episode" style="cursor:pointer; display:flex; align-items:center; gap:15px; background:#1e293b; padding:12px 16px; border-radius:8px;">
+        ${animeTerpilih.episodes.map(ep => `
+          <a href="${ep.link}" target="_blank" style="display:flex; align-items:center; gap:15px; background:#1e293b; padding:12px 16px; border-radius:8px; text-decoration:none; color:inherit; transition:background 0.2s;" 
+             onmouseover="this.style.background='#2e3b55'" 
+             onmouseout="this.style.background='#1e293b'">
             <span style="background:#3b82f6; color:white; min-width:40px; height:40px; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:bold;">${ep.ep}</span>
             <div style="flex:1;">
               <p style="font-weight:500; margin:0;">${ep.title}</p>
-              <p style="font-size:0.8rem; color:#9ca3af; margin:4px 0 0 0;">Klik untuk memutar video</p>
+              <p style="font-size:0.8rem; color:#9ca3af; margin:4px 0 0 0;">Buka di YouTube Muse Indonesia</p>
             </div>
-            <span style="color:#34d399;">▶ Tonton</span>
-          </div>
+            <span style="color:#ff0000;">▶ Tonton</span>
+          </a>
         `).join('')}
       </div>
     </div>
     
-    <div id="tempat-video" style="grid-column:1/-1; margin-top:25px; display:none;"></div>
-    
-    <p style="grid-column:1/-1; text-align:center; color:#6b7280; font-size:0.8rem; margin-top:15px;">
-      Sumber video: <strong>Muse Indonesia</strong> • 
-      <a href="${animeTerpilih.channel}" target="_blank" style="color:#60a5fa;">Buka Channel YouTube ↗</a>
+    <p style="grid-column:1/-1; text-align:center; color:#6b7280; font-size:0.8rem; margin-top:20px; padding-top:15px; border-top:1px solid #2a2a3c;">
+      🎬 Semua video ditayangkan oleh <strong>Muse Indonesia</strong> di YouTube • Klik akan membuka di tab baru
     </p>
   `;
   
   document.getElementById('kembali-btn').addEventListener('click', () => {
     tampilkanDaftarAnime(animeList);
     animeTerpilih = null;
-  });
-  
-  animeTerpilih.episodes.forEach((ep, idx) => {
-    const baris = document.querySelector(`.baris-episode[data-idx="${idx}"]`);
-    const tempatVideo = document.getElementById('tempat-video');
-    if (baris && tempatVideo) {
-      baris.addEventListener('click', () => {
-        tempatVideo.style.display = 'block';
-        tempatVideo.innerHTML = `
-          <div style="background:#1e293b; padding:20px; border-radius:10px;">
-            <h4 style="margin-bottom:12px; color:#e0e7ff;">▶ ${ep.title}</h4>
-            <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px;">
-              <iframe 
-                src="https://www.youtube.com/embed/${ep.videoId}?rel=0&modestbranding=1&list=0"
-                style="position:absolute; top:0; left:0; width:100%; height:100%; border:none;"
-                allowfullscreen 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
-              </iframe>
-            </div>
-            <p style="margin-top:10px; font-size:0.8rem; color:#9ca3af;">
-              <a href="https://www.youtube.com/watch?v=${ep.videoId}" target="_blank" style="color:#60a5fa;">🔗 Buka di YouTube</a>
-            </p>
-          </div>
-        `;
-        tempatVideo.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-    }
   });
 }
 
