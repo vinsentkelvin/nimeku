@@ -13,8 +13,8 @@ const animeList = [
     img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Spy%20x%20Family",
     episodes: [
-      { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/watch?v=ftYlLDRjh38" },
-      { ep: 2, title: "Temu Pertama", link: "https://www.youtube.com/watch?v=GANTI_LINK_VIDEO_EPISODE_2" }
+      { ep: 1, title: "Operasi Strix", link: "https://www.youtube.com/watch?v=ftYlLDRjh38", dubInfo: "🎙️ Dubbing Indonesia" },
+      { ep: 2, title: "Temu Pertama", link: "https://www.youtube.com/watch?v=GANTI_LINK_VIDEO_EPISODE_2", dubInfo: "🎙️ Dubbing Indonesia" }
     ]
   }
 ];
@@ -41,8 +41,9 @@ function tampilkanDaftarAnime(list) {
           <p style="font-weight:bold; font-size:1.05rem; margin:2px 0;">${anime.titleId}</p>
           <p style="color:#818cf8; font-size:0.8rem;">${anime.genre}</p>
           <p style="font-size:0.8rem; color:#9ca3af;">${anime.totalEpisodes} Episode</p>
+          <p style="color:#34d399; font-size:0.75rem; margin:4px 0;">🎙️ Tersedia Dubbing Indonesia</p>
           <p style="margin-top:4px; font-size:0.85rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;">${anime.desc}</p>
-          <button style="margin-top:10px; background:linear-gradient(90deg,#3b82f6,#8b5cf6); color:white; border:none; padding:6px 14px; border-radius:6px; cursor:pointer; font-size:0.85rem;">▶ Lihat Episode</button>
+          <button style="margin-top:8px; background:linear-gradient(90deg,#3b82f6,#8b5cf6); color:white; border:none; padding:6px 14px; border-radius:6px; cursor:pointer; font-size:0.85rem;">▶ Lihat Episode</button>
         </div>
       </div>
     `;
@@ -72,7 +73,8 @@ function bukaDetailAnime(id) {
         <h2 style="font-size:1.5rem; margin-bottom:8px;">${animeTerpilih.titleId}</h2>
         <p style="color:#a5b4fc; margin-bottom:8px;">${animeTerpilih.genre}</p>
         <span style="background:#10b981; color:#0f172a; font-size:0.8rem; padding:3px 10px; border-radius:12px;">${animeTerpilih.status}</span>
-        <p style="margin-top:12px; color:#d1d5db;">${animeTerpilih.desc}</p>
+        <p style="color:#34d399; font-size:0.9rem; margin:8px 0;">🎙️ Tersedia Dubbing Indonesia</p>
+        <p style="margin-top:8px; color:#d1d5db;">${animeTerpilih.desc}</p>
         <p style="margin-top:8px; color:#9ca3af;">Total Episode: ${animeTerpilih.totalEpisodes}</p>
         <a href="${animeTerpilih.channel}" target="_blank" style="display:inline-block; margin-top:12px; background:#ff0000; color:white; padding:8px 16px; border-radius:6px; text-decoration:none; font-size:0.9rem;">📺 Channel Muse Indonesia</a>
       </div>
@@ -82,15 +84,15 @@ function bukaDetailAnime(id) {
       <h3 style="margin-bottom:15px;">📺 Daftar Episode — Klik untuk Tonton</h3>
       <div style="display:flex; flex-direction:column; gap:10px;">
         ${animeTerpilih.episodes.map(ep => `
-          <a href="${ep.link}" target="_blank" style="display:flex; align-items:center; gap:15px; background:#1e293b; padding:12px 16px; border-radius:8px; text-decoration:none; color:inherit; transition:background 0.2s;" 
+          <a href="${ep.link}" target="_blank" style="display:flex; align-items:center; gap:15px; background:#1e293b; padding:14px 16px; border-radius:8px; text-decoration:none; color:inherit; transition:background 0.2s;" 
              onmouseover="this.style.background='#2e3b55'" 
              onmouseout="this.style.background='#1e293b'">
             <span style="background:#3b82f6; color:white; min-width:40px; height:40px; display:flex; align-items:center; justify-content:center; border-radius:6px; font-weight:bold;">${ep.ep}</span>
             <div style="flex:1;">
               <p style="font-weight:500; margin:0;">${ep.title}</p>
-              <p style="font-size:0.8rem; color:#9ca3af; margin:4px 0 0 0;">Buka di YouTube Muse Indonesia</p>
+              <p style="font-size:0.75rem; color:#34d399; margin:4px 0 0 0;">${ep.dubInfo}</p>
             </div>
-            <span style="color:#ff0000;">▶ Tonton</span>
+            <span style="color:#ff0000; font-size:0.9rem;">▶ Tonton</span>
           </a>
         `).join('')}
       </div>
