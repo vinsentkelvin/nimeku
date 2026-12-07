@@ -4,58 +4,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nimeku - Jelajahi informasi anime favoritmu.">
+  <meta name="description" content="Nimeku - Temukan dan jelajahi anime favoritmu.">
   <title>Nimeku - Anime Discovery</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="index.html">NIMEKU<span>.</span></a>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NIMEKU<span>.</span></a>
     <nav>
-      <a href="#beranda">Beranda</a>
+      <a href="#home">Beranda</a>
       <a href="#anime">Jelajahi Anime</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="beranda">
+    <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow">YOUR ANIME UNIVERSE</p>
+        <span class="tagline">YOUR ANIME UNIVERSE</span>
         <h1>Temukan Dunia<br><span>Anime Favoritmu.</span></h1>
-        <p>Jelajahi berbagai anime, cari judul favorit, dan temukan petualangan berikutnya.</p>
-        <a class="hero-button" href="#anime">Jelajahi Sekarang</a>
+        <p>Jelajahi berbagai anime, temukan cerita menarik, dan cari tontonan favoritmu berikutnya.</p>
+        <a href="#anime" class="hero-button">Mulai Jelajahi</a>
       </div>
+      <div class="hero-decoration">N</div>
     </section>
 
     <section class="anime-section" id="anime">
-      <div class="section-heading">
+      <div class="section-title">
         <div>
-          <p class="eyebrow">EXPLORE COLLECTION</p>
+          <span class="tagline">EXPLORE COLLECTION</span>
           <h2>Jelajahi Anime</h2>
+          <p>Temukan anime yang ingin kamu cari.</p>
         </div>
-        <p id="result-count"></p>
+        <span id="result-count">Memuat anime...</span>
       </div>
 
       <div class="filter-bar">
-        <input type="search" id="search-anime" placeholder="Cari judul anime...">
+        <input
+          type="search"
+          id="search-anime"
+          placeholder="Cari judul anime..."
+          autocomplete="off"
+        >
+
         <select id="genre-filter">
           <option value="all">Semua Genre</option>
           <option value="Action">Action</option>
-          <option value="Fantasy">Fantasy</option>
           <option value="Adventure">Adventure</option>
+          <option value="Fantasy">Fantasy</option>
           <option value="Romance">Romance</option>
+          <option value="Comedy">Comedy</option>
           <option value="Drama">Drama</option>
         </select>
       </div>
 
-      <div class="anime-grid" id="anime-list"></div>
+      <div class="anime-grid" id="anime-list">
+        <p class="loading">Memuat daftar anime...</p>
+      </div>
     </section>
   </main>
 
   <footer>
-    <a class="logo" href="index.html">NIMEKU<span>.</span></a>
-    <p>Temukan anime favoritmu di Nimeku.</p>
-    <p>© 2026 Nimeku. All rights reserved.</p>
+    <a href="index.html" class="logo">NIMEKU<span>.</span></a>
+    <p>Temukan dunia anime favoritmu.</p>
+    <small>© 2026 Nimeku. All rights reserved.</small>
   </footer>
 
   <script src="script.js"></script>
