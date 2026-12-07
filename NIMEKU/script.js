@@ -55,7 +55,7 @@ const animeList = [
     kunjungan: "1,1 rb kunjungan",
     desc: "Seorang pemuda meminjam kekuatan sihir yang luar biasa besar, namun ada harga yang harus dibayar — secara cicilan. Setiap kali menggunakan sihir, tagihannya datang mendekat. Sebuah kisah tentang utang sihir dan perjuangan melawan takdir.",
     sumber: "Muse Indonesia",
-    img: "https://i.postimg.cc/7hzGRMtC/personajes-de-spy-x-family-9908.jpg",
+    img: "https://i.postimg.cc/9XwxdDtv/Kashita-Maryoku-wa-Revo-Barai-de-Kyousei-Choushuu.jpg",
     channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
     episodes: [
       { ep: 1, title: "EPISODE 01", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️Jepang" },
