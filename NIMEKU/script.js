@@ -38,6 +38,39 @@ const animeList = [
     ]
   }
 ];
+{
+  id: 2,
+  titleJp: "Kashita Maryoku wa Revo Barai de Kyousei Choushuu Sub Indo",
+  titleId: "Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan",
+  pageTitle: "Nonton Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan Subtitle Indonesia",
+  genre: ["Fantasi", "Seinen"],
+  status: "Sedang Tayang",
+  tahun: "2026",
+  durasi: "24 min",
+  tipe: "TV",
+  kualitas: "HD",
+  totalEpisode: "12 Episode",
+  rating: "9.5",
+  penilaian: "1.122.981 penonton",
+  simpanCount: "8.187",
+  kunjungan: "1,1 rb kunjungan",
+  desc: "Seorang pemuda meminjam kekuatan sihir yang luar biasa besar, namun ada harga yang harus dibayar — secara cicilan. Setiap kali menggunakan sihir, tagihannya datang mendekat. Sebuah kisah tentang utang sihir dan perjuangan melawan takdir.",
+  sumber: "Muse Indonesia",
+  img: "https://i.postimg.cc/TAK_GAMBAR_DI_SINI.jpg",
+  channel: "https://www.youtube.com/@MuseIndonesia/search?query=Daya+Sihir+yang+Dipinjam",
+  episodes: [
+    { ep: 1, title: "EPISODE 01 — Daya Sihir yang Dipinjam Akan Ditagih Paksa dengan Sistem Cicilan", link: "https://www.youtube.com/watch?v=52eLs22DrAU", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 2, title: "EPISODE 02", link: "https://www.youtube.com/watch?v=IgRgeLUlIA0", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 3, title: "EPISODE 03", link: "https://www.youtube.com/watch?v=DoYhTGEA_Qk", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 4, title: "EPISODE 04", link: "https://www.youtube.com/watch?v=Rc7XAIezEac", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 5, title: "EPISODE 05", link: "https://www.youtube.com/watch?v=V3qn4gfplTU", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 6, title: "EPISODE 06", link: "https://www.youtube.com/watch?v=yPQstKhNnXQ", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 7, title: "EPISODE 07", link: "https://www.youtube.com/watch?v=AB4lEM6PQ80", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 8, title: "EPISODE 08", link: "https://www.youtube.com/watch?v=F7rqCccJ_Xk", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 9, title: "EPISODE 09", link: "https://www.youtube.com/watch?v=rTHK2CV2DR0", dubInfo: "🎙️ Takarir Indonesia" },
+    { ep: 10, title: "EPISODE 10", link: "https://www.youtube.com/watch?v=Tuf0xvXkxjQ", dubInfo: "🎙️ Takarir Indonesia" }
+  ]
+}
 
 // ==============================================
 // KODE TAMPILAN
