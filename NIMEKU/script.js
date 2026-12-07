@@ -1,90 +1,124 @@
 
-const animeList = [
+const animeData = [
   {
-    id: "solo-leveling",
     title: "Solo Leveling",
-    genre: "Action • Fantasy",
-    categories: ["action", "fantasy"],
-    description: "Petualangan seorang hunter yang berusaha menjadi semakin kuat.",
-    image: "https://placehold.co/400x550/151b2a/ffffff?text=Solo+Leveling"
+    genre: "Action",
+    year: "2024",
+    rating: "9.0",
+    image: "https://placehold.co/400x560/17142b/ffffff?text=Solo+Leveling",
+    description: "Petualangan Sung Jinwoo menjadi hunter terkuat."
   },
   {
-    id: "demon-slayer",
     title: "Demon Slayer",
-    genre: "Action • Adventure",
-    categories: ["action", "adventure"],
-    description: "Petualangan Tanjiro menghadapi para iblis.",
-    image: "https://placehold.co/400x550/151b2a/ffffff?text=Demon+Slayer"
+    genre: "Action",
+    year: "2019",
+    rating: "9.0",
+    image: "https://placehold.co/400x560/211414/ffffff?text=Demon+Slayer",
+    description: "Tanjiro berjuang menyelamatkan adiknya dari iblis."
   },
   {
-    id: "frieren",
+    title: "Attack on Titan",
+    genre: "Action",
+    year: "2013",
+    rating: "9.1",
+    image: "https://placehold.co/400x560/202020/ffffff?text=Attack+on+Titan",
+    description: "Manusia berjuang bertahan hidup dari serangan Titan."
+  },
+  {
     title: "Frieren",
-    genre: "Adventure • Fantasy",
-    categories: ["adventure", "fantasy"],
-    description: "Perjalanan seorang penyihir elf.",
-    image: "https://placehold.co/400x550/151b1a/ffffff?text=Frieren"
+    genre: "Fantasy",
+    year: "2023",
+    rating: "9.3",
+    image: "https://placehold.co/400x560/172334/ffffff?text=Frieren",
+    description: "Perjalanan seorang elf memahami arti kehidupan."
   },
   {
-    id: "one-piece",
     title: "One Piece",
-    genre: "Adventure • Action",
-    categories: ["adventure", "action"],
-    description: "Petualangan mencari harta karun legendaris.",
-    image: "https://placehold.co/400x550/151b2a/ffffff?text=One+Piece"
+    genre: "Adventure",
+    year: "1999",
+    rating: "9.0",
+    image: "https://placehold.co/400x560/182b40/ffffff?text=One+Piece",
+    description: "Petualangan Luffy mencari harta karun legendaris."
   },
   {
-    id: "jujutsu-kaisen",
     title: "Jujutsu Kaisen",
-    genre: "Action • Supernatural",
-    categories: ["action", "supernatural"],
-    description: "Pertarungan melawan kutukan berbahaya.",
-    image: "https://placehold.co/400x550/151b2a/ffffff?text=Jujutsu+Kaisen"
+    genre: "Action",
+    year: "2020",
+    rating: "8.8",
+    image: "https://placehold.co/400x560/24172e/ffffff?text=Jujutsu+Kaisen",
+    description: "Yuji Itadori menghadapi kutukan berbahaya."
+  },
+  {
+    title: "Spy x Family",
+    genre: "Comedy",
+    year: "2022",
+    rating: "8.5",
+    image: "https://placehold.co/400x560/26352a/ffffff?text=Spy+x+Family",
+    description: "Kisah keluarga palsu dengan rahasia masing-masing."
+  },
+  {
+    title: "Your Name",
+    genre: "Romance",
+    year: "2016",
+    rating: "8.9",
+    image: "https://placehold.co/400x560/26334a/ffffff?text=Your+Name",
+    description: "Dua remaja terhubung melalui kejadian misterius."
   }
 ];
 
-const animeContainer = document.getElementById("anime-list");
+const animeList = document.getElementById("anime-list");
 const searchInput = document.getElementById("search-anime");
 const genreFilter = document.getElementById("genre-filter");
 const resultCount = document.getElementById("result-count");
 
-function displayAnime() {
+function displayAnime(data) {
+  if (!animeList) return;
+
+  if (data.length === 0) {
+    animeList.innerHTML = `
+      <p class="empty-message">Anime tidak ditemukan.</p>
+    `;
+  } else {
+    animeList.innerHTML = data.map((anime, index) => `
+      <article class="anime-card">
+        <a href="detail.html?anime=${encodeURIComponent(anime.title)}">
+          <img src="${anime.image}" alt="${anime.title}" loading="lazy">
+          <div class="anime-info">
+            <h3>${anime.title}</h3>
+            <p>${anime.genre} • ${anime.year}</p>
+            <p>★ ${anime.rating}</p>
+          </div>
+        </a>
+      </article>
+    `).join("");
+  }
+
+  if (resultCount) {
+    resultCount.textContent = `${data.length} anime ditemukan`;
+  }
+}
+
+function filterAnime() {
   const keyword = searchInput.value.toLowerCase().trim();
   const selectedGenre = genreFilter.value;
 
-  const filteredAnime = animeList.filter(anime => {
-    const matchesSearch =
-      anime.title.toLowerCase().includes(keyword);
-
+  const filtered = animeData.filter(anime => {
+    const matchesTitle = anime.title.toLowerCase().includes(keyword);
     const matchesGenre =
-      selectedGenre === "all" ||
-      anime.categories.includes(selectedGenre);
+      selectedGenre === "all" || anime.genre === selectedGenre;
 
-    return matchesSearch && matchesGenre;
+    return matchesTitle && matchesGenre;
   });
 
-  resultCount.textContent =
-    "Menampilkan " + filteredAnime.length + " anime";
-
-  if (filteredAnime.length === 0) {
-    animeContainer.innerHTML =
-      "<p class='empty-result'>Anime tidak ditemukan.</p>";
-    return;
-  }
-
-  animeContainer.innerHTML = filteredAnime.map(anime => `
-    <a class="anime-card"
-       href="detail.html?id=${encodeURIComponent(anime.id)}">
-      <img src="${anime.image}" alt="${anime.title}">
-      <div class="anime-info">
-        <h3>${anime.title}</h3>
-        <p>${anime.genre}</p>
-        <span class="detail-button">Lihat Detail →</span>
-      </div>
-    </a>
-  `).join("");
+  displayAnime(filtered);
 }
 
-searchInput.addEventListener("input", displayAnime);
-genreFilter.addEventListener("change", displayAnime);
+if (searchInput) {
+  searchInput.addEventListener("input", filterAnime);
+}
 
-displayAnime();
+if (genreFilter) {
+  genreFilter.addEventListener("change", filterAnime);
+}
+
+displayAnime(animeData);
