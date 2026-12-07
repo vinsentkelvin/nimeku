@@ -6,7 +6,7 @@ const animeList = [
     rating: "4.8 ★",
     description: "Sung Jin-Woo, hunter terlembut, mendapat kemampuan unik untuk naik level tanpa batas.",
     image: "https://upload.wikimedia.org/wikipedia/en/7/71/Solo_Leveling_key_visual.jpg",
-    link: "https://www.crunchyroll.com/series/GH7H03Q20/solo-leveling"
+    link: ""https://i.imgur.com/6QZ8X3W.jpg",  // Solo Leveling"
   },
   {
     id: 2,
@@ -14,7 +14,7 @@ const animeList = [
     genre: "Action, Adventure",
     rating: "4.9 ★",
     description: "Tanjiro Kamado berjuang melawan iblis untuk menyembuhkan adiknya yang berubah menjadi iblis.",
-    image: "https://upload.wikimedia.org/wikipedia/en/0/0b/Demon_Slayer_Kimetsu_no_Yaiba_logo.jpg",
+    image: ""https://i.imgur.com/kC9z7L9.jpg",  // Demon Slayer",
     link: "https://www.crunchyroll.com/series/GY5903R0R/demon-slayer-kimetsu-no-yaiba"
   },
   {
