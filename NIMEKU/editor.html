@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -6,55 +7,126 @@
 <title>NIMEKU Visual Editor</title>
 <style>
 :root{color-scheme:dark;--bg:#0b0b13;--panel:#141421;--line:#29283c;--muted:#aaa7bd;--purple:#8b5cf6;--purple2:#6d45d8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f5ff;font:14px/1.45 Inter,Segoe UI,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f7f5ff;font:14px/1.45 Inter,Segoe UI,Arial,sans-serif}
 .top{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid var(--line);background:#11111c;position:sticky;top:0;z-index:10}
-.brand{font-weight:900;letter-spacing:1.4px;font-size:19px}.brand span{color:#a78bfa}.top small{color:var(--muted);margin-left:12px}
-.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#201e30;color:#fff;padding:9px 13px;border-radius:9px;cursor:pointer;font-weight:700}.btn.primary{background:var(--purple2);border-color:var(--purple2)}.btn:hover{filter:brightness(1.15)}
+.brand{font-weight:900;letter-spacing:1.4px;font-size:19px}
+.brand span{color:#a78bfa}
+.top small{color:var(--muted);margin-left:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#201e30;color:#fff;padding:9px 13px;border-radius:9px;cursor:pointer;font-weight:700}
+.btn.primary{background:var(--purple2);border-color:var(--purple2)}
+.btn:hover{filter:brightness(1.15)}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;min-height:calc(100vh - 64px)}
-.preview-wrap{padding:16px;min-width:0}.preview-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;color:var(--muted);font-size:12px}.frame-shell{height:calc(100vh - 112px);min-height:520px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff}.frame-shell iframe{width:100%;height:100%;border:0;background:white}
-.panel{border-left:1px solid var(--line);background:var(--panel);padding:20px;overflow:auto}.panel h2{font-size:17px;margin:0 0 5px}.hint{color:var(--muted);font-size:12px;margin:0 0 18px}.status{padding:10px 12px;background:#201e30;border:1px solid var(--line);border-radius:9px;color:#c4b5fd;font-size:12px;margin-bottom:16px}
-label{display:block;font-size:12px;color:#d8d4e8;font-weight:700;margin:14px 0 6px}input,textarea{width:100%;background:#0d0d17;border:1px solid #343149;border-radius:8px;color:#fff;padding:10px;font:13px inherit;outline:none}input:focus,textarea:focus{border-color:var(--purple)}textarea{min-height:86px;resize:vertical}.color-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.color-input{height:42px;padding:4px}.selected{font-size:12px;color:#c4b5fd;word-break:break-all;background:#0d0d17;padding:9px;border-radius:8px;border:1px solid var(--line)}
-.note{font-size:11px;color:#9f9bb2;line-height:1.6;margin-top:18px}.full{width:100%;margin-top:12px}.divider{height:1px;background:var(--line);margin:18px 0}
+.preview-wrap{padding:16px;min-width:0}
+.preview-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;color:var(--muted);font-size:12px}
+.frame-shell{height:calc(100vh - 112px);min-height:520px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff}
+.frame-shell iframe{width:100%;height:100%;border:0;background:white}
+.panel{border-left:1px solid var(--line);background:var(--panel);padding:20px;overflow:auto}
+.panel h2{font-size:17px;margin:0 0 5px}
+.hint{color:var(--muted);font-size:12px;margin:0 0 18px}
+.status{padding:10px 12px;background:#201e30;border:1px solid var(--line);border-radius:9px;color:#c4b5fd;font-size:12px;margin-bottom:16px}
+label{display:block;font-size:12px;color:#d8d4e8;font-weight:700;margin:14px 0 6px}
+input,textarea{width:100%;background:#0d0d17;border:1px solid #343149;border-radius:8px;color:#fff;padding:10px;font:13px inherit;outline:none}
+input:focus,textarea:focus{border-color:var(--purple)}
+textarea{min-height:86px;resize:vertical}
+.color-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.color-input{height:42px;padding:4px}
+.selected{font-size:12px;color:#c4b5fd;word-break:break-all;background:#0d0d17;padding:9px;border-radius:8px;border:1px solid var(--line)}
+.note{font-size:11px;color:#9f9bb2;line-height:1.6;margin-top:18px}
+.full{width:100%;margin-top:12px}
+.divider{height:1px;background:var(--line);margin:18px 0}
 #empty{color:var(--muted);font-size:13px;line-height:1.6}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.panel{border-left:0;border-top:1px solid var(--line)}.frame-shell{height:65vh;min-height:420px}.top{height:auto;min-height:64px;gap:12px;align-items:flex-start;padding:12px;flex-direction:column}.top small{display:block;margin:3px 0 0}.preview-wrap{padding:10px}}
+.transparent-option{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:#d8d4e8}
+.transparent-option input{width:auto;margin:0}
+@media(max-width:850px){
+.layout{grid-template-columns:1fr}
+.panel{border-left:0;border-top:1px solid var(--line)}
+.frame-shell{height:65vh;min-height:420px}
+.top{height:auto;min-height:64px;gap:12px;align-items:flex-start;padding:12px;flex-direction:column}
+.top small{display:block;margin:3px 0 0}
+.preview-wrap{padding:10px}
+}
 </style>
 </head>
 <body>
+
 <header class="top">
-  <div><div class="brand">NIMEKU<span>.</span> STUDIO</div><small>Visual editor · klik bagian website untuk mengedit</small></div>
+  <div>
+    <div class="brand">NIMEKU<span>.</span> STUDIO</div>
+    <small>Visual editor · klik bagian website untuk mengedit</small>
+  </div>
   <div class="actions">
     <button class="btn" id="reload">Muat ulang</button>
     <button class="btn" id="reset">Batalkan edit</button>
     <button class="btn primary" id="export">Download index.html</button>
   </div>
 </header>
+
 <div class="layout">
   <main class="preview-wrap">
-    <div class="preview-head"><span>PRATINJAU WEBSITE</span><span id="mode">Klik elemen untuk memilih</span></div>
-    <div class="frame-shell"><iframe id="site" src="index.html" title="Pratinjau NIMEKU"></iframe></div>
+    <div class="preview-head">
+      <span>PRATINJAU WEBSITE</span>
+      <span id="mode">Klik elemen untuk memilih</span>
+    </div>
+    <div class="frame-shell">
+      <iframe id="site" src="index.html" title="Pratinjau NIMEKU"></iframe>
+    </div>
   </main>
+
   <aside class="panel">
     <h2>Pengaturan elemen</h2>
     <p class="hint">Pilih tulisan, gambar, atau bagian website di sebelah kiri.</p>
+
     <div class="status" id="status">Menunggu website dimuat…</div>
-    <div id="empty">Belum ada elemen dipilih.<br><br>1. Klik tombol “Aktifkan klik edit” di bawah.<br>2. Klik bagian website yang ingin diubah.<br>3. Ubah isi atau tampilannya di panel ini.</div>
+
+    <div id="empty">
+      Belum ada elemen dipilih.<br><br>
+      1. Klik tombol “Aktifkan klik edit” di bawah.<br>
+      2. Klik bagian website yang ingin diubah.<br>
+      3. Ubah isi atau tampilannya di panel ini.
+    </div>
+
     <div id="editor" hidden>
-      <label>Elemen terpilih</label><div class="selected" id="selected"></div>
+      <label>Elemen terpilih</label>
+      <div class="selected" id="selected"></div>
+
       <label for="textValue">Tulisan</label>
       <textarea id="textValue" placeholder="Ubah tulisan yang dipilih"></textarea>
+
       <label for="imageValue">URL gambar (untuk gambar/banner)</label>
       <input id="imageValue" type="url" placeholder="https://...">
+
       <div class="color-row">
-        <div><label for="textColor">Warna tulisan</label><input class="color-input" id="textColor" type="color" value="#ffffff"></div>
-        <div><label for="bgColor">Warna latar</label><input class="color-input" id="bgColor" type="color" value="#151522"></div>
+        <div>
+          <label for="textColor">Warna tulisan</label>
+          <input class="color-input" id="textColor" type="color" value="#ffffff">
+        </div>
+        <div>
+          <label for="bgColor">Warna latar</label>
+          <input class="color-input" id="bgColor" type="color" value="#151522">
+        </div>
       </div>
+
+      <label class="transparent-option">
+        <input type="checkbox" id="transparentBg">
+        Pertahankan latar transparan
+      </label>
+
       <button class="btn primary full" id="apply">Terapkan perubahan</button>
     </div>
+
     <div class="divider"></div>
+
     <button class="btn full" id="toggle">Aktifkan klik edit</button>
-    <p class="note"><b>Cara menyimpan:</b> setelah selesai, klik “Download index.html”, lalu ganti file index.html di folder NIMEKU/GitHub dengan file hasil unduhan. Cloudflare Pages akan memperbarui website setelah perubahan dikirim ke GitHub.<br><br>Catatan: versi awal ini mengedit teks, warna, dan gambar pada elemen halaman. Data anime yang dibuat ulang otomatis oleh script (judul/poster katalog) akan dibuatkan pengaturan khusus pada tahap berikutnya agar pencarian dan halaman detail tetap aman.</p>
+
+    <p class="note">
+      <b>Cara menyimpan:</b> setelah selesai, klik “Download index.html”, lalu ganti file index.html di folder NIMEKU/GitHub dengan file hasil unduhan. Cloudflare Pages akan memperbarui website setelah perubahan dikirim ke GitHub.<br><br>
+      Catatan: versi awal ini mengedit teks, warna, dan gambar pada elemen halaman. Data anime yang dibuat ulang otomatis oleh script (judul/poster katalog) akan dibuatkan pengaturan khusus di tahap berikutnya.
+    </p>
   </aside>
 </div>
+
 <script>
 (() => {
  const frame=document.getElementById('site');
@@ -67,77 +139,244 @@ label{display:block;font-size:12px;color:#d8d4e8;font-weight:700;margin:14px 0 6
  const imageValue=document.getElementById('imageValue');
  const textColor=document.getElementById('textColor');
  const bgColor=document.getElementById('bgColor');
- let active=false, selected=null, originalHTML='', hoverStyle=null, outlineStyle=null;
+ const transparentBg=document.getElementById('transparentBg');
+
+ let active=false, selected=null;
+
  const $=id=>document.getElementById(id);
  function doc(){return frame.contentDocument}
  function say(s){status.textContent=s}
- function safeDoc(){try{return doc() && doc().body}catch(e){return null}}
+
  function inject(){
-   const d=doc(); if(!d||!d.body)return;
+   const d=doc();
+   if(!d||!d.body)return;
    if(d.getElementById('nimeku-editor-style'))return;
-   const st=d.createElement('style');st.id='nimeku-editor-style';
-   st.textContent=`.nimeku-edit-hover{outline:2px dashed #a78bfa!important;outline-offset:2px;cursor:pointer!important}.nimeku-edit-selected{outline:3px solid #8b5cf6!important;outline-offset:2px}`;
+
+   const st=d.createElement('style');
+   st.id='nimeku-editor-style';
+   st.textContent=`
+     .nimeku-edit-hover{
+       outline:2px dashed #a78bfa!important;
+       outline-offset:2px;
+       cursor:pointer!important
+     }
+     .nimeku-edit-selected{
+       outline:3px solid #8b5cf6!important;
+       outline-offset:2px
+     }`;
    d.head.appendChild(st);
  }
- function describe(el){let s=el.tagName.toLowerCase();if(el.id)s+='#'+el.id;if(el.classList&&el.classList.length)s+='.'+[...el.classList].filter(x=>!x.startsWith('nimeku-edit-')).slice(0,3).join('.');return s}
+
+ function describe(el){
+   let s=el.tagName.toLowerCase();
+   if(el.id)s+='#'+el.id;
+   if(el.classList&&el.classList.length){
+     s+='.'+[...el.classList]
+       .filter(x=>!x.startsWith('nimeku-edit-'))
+       .slice(0,3).join('.');
+   }
+   return s;
+ }
+
+ function rgbToHex(rgb){
+   if(!rgb||rgb==='transparent')return null;
+   const m=rgb.match(/[\d.]+/g);
+   if(!m||m.length<3)return null;
+   return '#'+m.slice(0,3)
+     .map(x=>Math.round(Number(x)).toString(16).padStart(2,'0'))
+     .join('');
+ }
+
+ function isTransparent(el){
+   const bg=getComputedStyle(el).backgroundColor;
+   if(bg==='transparent')return true;
+   const match=bg.match(/rgba?\(([^)]+)\)/);
+   if(!match)return false;
+   const values=match[1].split(',').map(x=>x.trim());
+   return values.length===4 && Number(values[3])===0;
+ }
+
  function pick(el){
    if(!el||el===doc().body||el===doc().documentElement)return;
-   if(el.closest('.anime-card')){say('Kartu katalog anime dikelola oleh data script. Edit kartu akan ditambahkan di tahap berikutnya.');return}
+
+   if(el.closest('.anime-card')){
+     say('Kartu katalog anime dikelola oleh data script. Edit kartu akan ditambahkan di tahap berikutnya.');
+     return;
+   }
+
    if(selected)selected.classList.remove('nimeku-edit-selected');
-   selected=el;selected.classList.add('nimeku-edit-selected');
+
+   selected=el;
+   selected.classList.add('nimeku-edit-selected');
+
    selectedLabel.textContent=describe(el);
-   const simpleText = el.children.length===0 || [...el.children].every(child=>child.tagName==='BR');
+
+   const simpleText=el.children.length===0 ||
+     [...el.children].every(child=>child.tagName==='BR');
+
    textValue.value=(simpleText?el.textContent:el.innerText||'').trim();
    textValue.disabled=!simpleText;
-   textValue.placeholder=simpleText?'Ubah tulisan yang dipilih':'Elemen ini berisi beberapa bagian. Pilih teks di dalamnya secara langsung.';
-   const currentBackground = getComputedStyle(el).backgroundImage || '';
-   imageValue.value=el.tagName==='IMG'?(el.getAttribute('src')||''):(currentBackground.match(/url\\(["']?(.*?)["']?\\)/)?.[1]||'');
+   textValue.placeholder=simpleText
+     ?'Ubah tulisan yang dipilih'
+     :'Elemen ini berisi beberapa bagian. Pilih teks di dalamnya secara langsung.';
+
+   const currentBackground=getComputedStyle(el).backgroundImage||'';
+
+   imageValue.value=el.tagName==='IMG'
+     ?(el.getAttribute('src')||'')
+     :(currentBackground.match(/url\(["']?(.*?)["']?\)/)?.[1]||'');
+
    textColor.value=rgbToHex(getComputedStyle(el).color)||'#ffffff';
+
+   const transparent=isTransparent(el);
+   transparentBg.checked=transparent;
    bgColor.value=rgbToHex(getComputedStyle(el).backgroundColor)||'#151522';
-   empty.hidden=true;editor.hidden=false;say('Elemen dipilih. Ubah nilainya lalu tekan Terapkan.');
+
+   empty.hidden=true;
+   editor.hidden=false;
+   say('Elemen dipilih. Ubah nilainya lalu tekan Terapkan.');
  }
- function rgbToHex(rgb){if(!rgb||rgb==='transparent')return null;const m=rgb.match(/\\d+/g);if(!m||m.length<3)return null;return '#'+m.slice(0,3).map(x=>Number(x).toString(16).padStart(2,'0')).join('')}
+
  function enable(){
-   const d=doc();if(!d||!d.body){say('Halaman belum siap. Tekan Muat ulang.');return}
-   inject();active=true;toggle.textContent='Matikan klik edit';$('mode').textContent='Mode edit aktif';
-   d.addEventListener('mouseover',onOver,true);d.addEventListener('mouseout',onOut,true);d.addEventListener('click',onClick,true);
+   const d=doc();
+   if(!d||!d.body){
+     say('Halaman belum siap. Tekan Muat ulang.');
+     return;
+   }
+
+   inject();
+   active=true;
+   toggle.textContent='Matikan klik edit';
+   $('mode').textContent='Mode edit aktif';
+
+   d.addEventListener('mouseover',onOver,true);
+   d.addEventListener('mouseout',onOut,true);
+   d.addEventListener('click',onClick,true);
+
    say('Mode edit aktif. Klik bagian website yang ingin diubah.');
  }
+
  function disable(){
-   const d=doc();if(d){d.removeEventListener('mouseover',onOver,true);d.removeEventListener('mouseout',onOut,true);d.removeEventListener('click',onClick,true)}
-   active=false;toggle.textContent='Aktifkan klik edit';$('mode').textContent='Pratinjau normal';
-   if(selected){selected.classList.remove('nimeku-edit-selected');selected=null}
+   const d=doc();
+
+   if(d){
+     d.removeEventListener('mouseover',onOver,true);
+     d.removeEventListener('mouseout',onOut,true);
+     d.removeEventListener('click',onClick,true);
+   }
+
+   active=false;
+   toggle.textContent='Aktifkan klik edit';
+   $('mode').textContent='Pratinjau normal';
+
+   if(selected){
+     selected.classList.remove('nimeku-edit-selected');
+     selected=null;
+   }
+
    say('Mode edit dimatikan.');
  }
- function onOver(e){if(!active)return;const el=e.target;if(el&&el!==selected)el.classList.add('nimeku-edit-hover')}
- function onOut(e){if(e.target)e.target.classList.remove('nimeku-edit-hover')}
- function onClick(e){if(!active)return;e.preventDefault();e.stopPropagation();pick(e.target)}
+
+ function onOver(e){
+   if(!active)return;
+   const el=e.target;
+   if(el&&el!==selected)el.classList.add('nimeku-edit-hover');
+ }
+
+ function onOut(e){
+   if(e.target)e.target.classList.remove('nimeku-edit-hover');
+ }
+
+ function onClick(e){
+   if(!active)return;
+   e.preventDefault();
+   e.stopPropagation();
+   pick(e.target);
+ }
+
  $('apply').addEventListener('click',()=>{
    if(!selected)return;
-   if(!textValue.disabled && textValue.value!=='')selected.textContent=textValue.value;
-   if(imageValue.value.trim()){
-     if(selected.tagName==='IMG')selected.src=imageValue.value.trim();
-     else selected.style.backgroundImage=`url("${imageValue.value.trim().replace(/"/g,'%22')}")`;
-     if(selected.classList.contains('hero'))selected.style.backgroundSize='cover';
+
+   if(!textValue.disabled){
+     selected.textContent=textValue.value;
    }
+
+   if(imageValue.value.trim()){
+     if(selected.tagName==='IMG'){
+       selected.src=imageValue.value.trim();
+     }else{
+       selected.style.backgroundImage=
+         `url("${imageValue.value.trim().replace(/"/g,'%22')}")`;
+     }
+
+     if(selected.classList.contains('hero')){
+       selected.style.backgroundSize='cover';
+     }
+   }
+
    selected.style.color=textColor.value;
-   selected.style.backgroundColor=bgColor.value;
-   say('Perubahan diterapkan pada pratinjau. Download index.html untuk menyimpan.');
+
+   // Perbaikan: background transparan tidak dipaksa menjadi warna gelap.
+   if(transparentBg.checked){
+     selected.style.backgroundColor='transparent';
+   }else{
+     selected.style.backgroundColor=bgColor.value;
+   }
+
+   say('Perubahan diterapkan. Background transparan tetap dipertahankan jika dipilih.');
  });
- toggle.addEventListener('click',()=>active?disable():enable());
- $('reload').addEventListener('click',()=>{disable();frame.src='index.html?editorReload='+Date.now();frame.onload=()=>say('Website siap diedit.');});
- $('reset').addEventListener('click',()=>{disable();frame.src='index.html?editorReset='+Date.now();frame.onload=()=>say('Edit pratinjau dibatalkan.');empty.hidden=false;editor.hidden=true;});
+
+ toggle.addEventListener('click',()=>{
+   active?disable():enable();
+ });
+
+ $('reload').addEventListener('click',()=>{
+   disable();
+   frame.src='index.html?editorReload='+Date.now();
+   frame.onload=()=>say('Website siap diedit.');
+ });
+
+ $('reset').addEventListener('click',()=>{
+   disable();
+   frame.src='index.html?editorReset='+Date.now();
+   frame.onload=()=>{
+     say('Edit pratinjau dibatalkan.');
+     empty.hidden=false;
+     editor.hidden=true;
+   };
+ });
+
  $('export').addEventListener('click',()=>{
-   const d=doc();if(!d||!d.documentElement){say('Pratinjau belum siap.');return}
+   const d=doc();
+
+   if(!d||!d.documentElement){
+     say('Pratinjau belum siap.');
+     return;
+   }
+
    const clone=d.documentElement.cloneNode(true);
+
    clone.querySelectorAll('#nimeku-editor-style').forEach(x=>x.remove());
-   clone.querySelectorAll('.nimeku-edit-hover,.nimeku-edit-selected').forEach(x=>x.classList.remove('nimeku-edit-hover','nimeku-edit-selected'));
-   const output='<!DOCTYPE html>\\n'+clone.outerHTML;
+
+   clone.querySelectorAll('.nimeku-edit-hover,.nimeku-edit-selected')
+     .forEach(x=>x.classList.remove('nimeku-edit-hover','nimeku-edit-selected'));
+
+   const output='<!DOCTYPE html>\n'+clone.outerHTML;
    const blob=new Blob([output],{type:'text/html;charset=utf-8'});
-   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='index.html';a.click();URL.revokeObjectURL(a.href);
+
+   const a=document.createElement('a');
+   a.href=URL.createObjectURL(blob);
+   a.download='index.html';
+   a.click();
+
+   setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+
    say('File index.html berhasil dibuat. Periksa hasilnya sebelum mengganti file website.');
  });
- frame.addEventListener('load',()=>{say('Website siap. Aktifkan klik edit untuk mulai.');});
+
+ frame.addEventListener('load',()=>{
+   say('Website siap. Aktifkan klik edit untuk mulai.');
+ });
 })();
 </script>
 </body>
