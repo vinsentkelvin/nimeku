@@ -1,0 +1,371 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0b0e17;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101522;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 900;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #5b8cff;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #b9c2d5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #5b8cff;
+}
+
+.hero {
+  min-height: 470px;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #0b0e17 10%, rgba(11,14,23,.85) 50%, rgba(11,14,23,.15)),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tagline {
+  color: #6d9bff;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+  color: #b9c2d5;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 7px;
+  background: #386cff;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #2453dc;
+}
+
+.anime-section {
+  padding: 55px 7%;
+}
+
+.anime-section h2 {
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.anime-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.anime-card {
+  background: #151b2a;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.anime-card:hover {
+  transform: translateY(-7px);
+}
+
+.anime-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.anime-info {
+  padding: 13px;
+}
+
+.anime-info h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.anime-info p {
+  color: #9ca9bf;
+  font-size: 12px;
+}
+
+footer {
+  background: #101522;
+  text-align: center;
+  padding: 35px;
+  color: #9ca9bf;
+  line-height: 2;
+}
+
+footer h2 {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .anime-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 380px;
+    padding: 50px 6%;
+  }
+
+  .anime-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .anime-section {
+    padding: 35px 5%;
+  }
+}
+
+/* HALAMAN DETAIL */
+
+.detail-page {
+  padding: 35px 7%;
+  min-height: 600px;
+}
+
+.back-link {
+  color: #7da3ff;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+.detail-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.detail-content img {
+  width: 200px;
+  border-radius: 12px;
+}
+
+.detail-content h1 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.description {
+  color: #b9c2d5;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.episode-section,
+.player-section {
+  margin-bottom: 40px;
+}
+
+.episode-section h2,
+.player-section h2 {
+  margin-bottom: 20px;
+}
+
+.episode-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.episode-button {
+  padding: 13px 20px;
+  background: #192337;
+  color: white;
+  border: 1px solid #30415f;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.episode-button:hover {
+  background: #386cff;
+}
+
+.video-player {
+  background: #05070c;
+  min-height: 300px;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #aab3c5;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding: 20px;
+}
+
+.video-player iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border: none;
+}
+
+.detail-button {
+  display: inline-block;
+  margin-top: 12px;
+  color: #7da3ff;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .detail-content {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .detail-content img {
+    width: 115px;
+  }
+
+  .detail-content h1 {
+    font-size: 22px;
+  }
+
+  .detail-page {
+    padding: 25px 5%;
+  }
+}
+
+/* SEARCH DAN FILTER */
+
+.search-area {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.search-area input,
+.search-area select {
+  padding: 14px;
+  background: #151b2a;
+  border: 1px solid #293650;
+  border-radius: 8px;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-area input {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-area select {
+  min-width: 170px;
+  cursor: pointer;
+}
+
+.search-area input:focus,
+.search-area select:focus {
+  border-color: #5b8cff;
+}
+
+.result-count {
+  color: #9ca9bf;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.empty-result {
+  color: #9ca9bf;
+  padding: 25px 0;
+}
+
+.anime-card {
+  display: block;
+  text-decoration: none;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .search-area {
+    flex-direction: column;
+  }
+
+  .search-area select {
+    width: 100%;
+  }
+}
